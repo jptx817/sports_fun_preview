@@ -1,0 +1,1153 @@
+{
+  "assessment": {
+    "classification": "Watch",
+    "reason": "Review current personnel, weather and a source-qualified line before acting",
+    "role": "Unreviewed foundation; final classification requires on-demand handicap"
+  },
+  "availability": {
+    "complete_matchup_statistics": true,
+    "current_personnel": false,
+    "line_movement": false,
+    "market": true,
+    "model": true,
+    "opening_line": false,
+    "weather": false
+  },
+  "away_team": {
+    "abbreviation": "JXST",
+    "capsule": {
+      "available": true,
+      "role": "Historical/preseason presentation context; not current availability or the approved model rating authority",
+      "url": "https://jptx817.github.io/sports_fun_preview/cfb/teams/jacksonville-state/index.html"
+    },
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "current_personnel": {
+      "available": false,
+      "reason": "No source-qualified current QB, injury, OL or coaching update in this capture",
+      "value": null
+    },
+    "id": "55",
+    "id_namespace": "CFBD",
+    "name": "Jacksonville State",
+    "preseason_notes": {
+      "as_of": null,
+      "available": true,
+      "content": {
+        "expert_notes": [
+          {
+            "detail": "The source picks Jacksonville State to win CUSA because of defensive returning talent, Caden Creel's system fit, receiver upside, and a schedule with no unwinnable game.",
+            "label": "Core Thesis",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "Caden Creel fits the offense and should be more comfortable; Deondre Johnson and Ronnel Johnson are expected to be used more fully.",
+            "label": "Offense Outlook",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "The defensive line, linebackers, and secondary are all framed as strong CUSA groups with Brian Williams in Year 2.",
+            "label": "Defense Outlook",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          }
+        ],
+        "feldman_freaks": [],
+        "key_players": [
+          {
+            "detail": "QB System QB central to the title case.",
+            "label": "Caden Creel",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "WR Large red-zone/deep threat expected to be used more.",
+            "label": "Deondre Johnson",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "WR Transfer receiver expected to contribute.",
+            "label": "Ronnel Johnson",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "S All-conference safety and secondary anchor.",
+            "label": "Caleb Nix",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          }
+        ],
+        "team": "Jacksonville State"
+      },
+      "current_availability_verified": false,
+      "season": 2026,
+      "warning": "Historical preseason context only; item attribution retained, original date may be unknown. Never evidence of current player availability."
+    },
+    "ratings": {
+      "opponent_adjusted": {
+        "ppa": {
+          "defense_allowed": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.0234477530071194
+          },
+          "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
+          "league_mean": 0.09959856632477036,
+          "offense": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": -0.05063551475939349
+          }
+        },
+        "successRate": {
+          "defense_allowed": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.013487468197179489
+          },
+          "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
+          "league_mean": 0.41578846646987455,
+          "offense": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.0013356865238451701
+          }
+        }
+      },
+      "overall": {
+        "available": false,
+        "reason": "The approved margin model has no standalone overall team power rating; do not substitute legacy capsule ratings",
+        "value": null
+      },
+      "pgwp": {
+        "actual_minus_expected_wins": 1.0101382061839104,
+        "actual_wins": 8,
+        "available": true,
+        "expected_wins": 6.98986179381609,
+        "games": 11,
+        "note": "Descriptive postgame win probability; not a pregame win forecast or automatic regression adjustment"
+      },
+      "strength_of_schedule": {
+        "ppa": {
+          "mean_opponent_defense_allowed": {
+            "available": true,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.061772700734074086
+          },
+          "mean_opponent_offense": {
+            "available": true,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": -0.06851296366582399
+          },
+          "role": "Diagnostic only; not an extra margin adjustment"
+        },
+        "successRate": {
+          "mean_opponent_defense_allowed": {
+            "available": true,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.02720060587794787
+          },
+          "mean_opponent_offense": {
+            "available": true,
+            "reason": null,
+            "unit": "fraction",
+            "value": -0.024778872575878116
+          },
+          "role": "Diagnostic only; not an extra margin adjustment"
+        }
+      }
+    },
+    "schedule_context": {
+      "days_between_kickoffs": {
+        "available": true,
+        "reason": null,
+        "unit": "days",
+        "value": 6.145833333333333
+      },
+      "motivation": {
+        "available": false,
+        "reason": "Look-ahead/letdown is interpretation, never a verified fact or automatic adjustment",
+        "value": null
+      },
+      "next_opponent": null,
+      "observed_at": "2026-11-29T08:17:13.724164+00:00",
+      "previous_opponent": {
+        "completed": true,
+        "game_id": "401871062",
+        "home_away": "away",
+        "kickoff": "2026-11-28T20:30:00.000Z",
+        "kickoff_time_tbd": false,
+        "opponent": "Delaware",
+        "opponent_id": "48",
+        "venue": "Delaware Stadium"
+      },
+      "source_url": "https://api.collegefootballdata.com/games",
+      "travel_distance": {
+        "available": false,
+        "reason": "Travel itinerary and routing are not captured",
+        "value": null
+      }
+    },
+    "tendencies": {
+      "attempts": 672.0,
+      "drives_per_game": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "drives/game",
+        "value": 10.454545454545455
+      },
+      "note": "Box rushing/pass attempts; sacks, scrambles and kneels unresolved. FBS games only.",
+      "pass_share": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "fraction",
+        "value": 0.44494047619047616
+      },
+      "plays_per_game": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "plays/game",
+        "value": 62.18181818181818
+      },
+      "run_share": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "fraction",
+        "value": 0.5550595238095238
+      },
+      "seconds_per_snap": {
+        "available": false,
+        "reason": "Not captured; volume is not clock tempo",
+        "value": null
+      }
+    }
+  },
+  "central_date": "2026-11-29",
+  "conventions": {
+    "aggregation": "Raw matchup values are equal-game means against FBS opponents, completed before cutoff. Rank 1 is best: higher offense, lower defensive allowance. Prior ranks use the prior season FBS pool.",
+    "difference": "market_spread_home minus model_spread_home; positive favors home against the observed spread, negative favors away. Not a cover probability or validated betting edge.",
+    "market": "Named provider observed through CFBD; timestamp is retrieval, not sportsbook update time. Quotes are snapshots, never implied live. Odds are unavailable.",
+    "missing": "Null means unavailable, with an availability/reason field. Missing values must never be read as zero.",
+    "ratings": "Opponent-adjusted PPA/play and success fractions, deviations from league mean. Higher offense is better; lower defensive allowance is better. Not power-rating points.",
+    "spreads": "Points, home perspective: negative favors home; positive favors away.",
+    "tempo": "Reported offensive plays/drives per game; descriptive volume, not seconds per snap or a projection input.",
+    "time": "ISO 8601 timestamps include offsets. Central display uses America/Chicago, including daylight saving changes."
+  },
+  "counterargument": "Jacksonville State's passing defense allows 0.055 PPA/play (#26/138, lower is better) and 39.1% success. That resistance is a counterpath to Liberty's model-preferred side.",
+  "cutoffs": {
+    "advanced_statistics": "2026-11-29T08:17:23.544544+00:00",
+    "market_snapshot": "2026-11-29T08:17:30.258915+00:00",
+    "meaning": "Receipt upper bounds and prediction information cutoff, not claims of provider publication time.",
+    "prediction_information": "2026-11-29T08:17:34.602523Z",
+    "ratings": "2026-11-29T08:17:13.724164+00:00",
+    "results": "2026-11-29T08:17:13.724164+00:00"
+  },
+  "delivery_mode": "briefing",
+  "display_timezone": "America/Chicago",
+  "game_id": "401869535",
+  "generated_at": "2026-11-29T08:17:34.602523Z",
+  "home_team": {
+    "abbreviation": "LIB",
+    "capsule": {
+      "available": true,
+      "role": "Historical/preseason presentation context; not current availability or the approved model rating authority",
+      "url": "https://jptx817.github.io/sports_fun_preview/cfb/teams/liberty/index.html"
+    },
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "current_personnel": {
+      "available": false,
+      "reason": "No source-qualified current QB, injury, OL or coaching update in this capture",
+      "value": null
+    },
+    "id": "2335",
+    "id_namespace": "CFBD",
+    "name": "Liberty",
+    "preseason_notes": {
+      "as_of": null,
+      "available": true,
+      "content": {
+        "expert_notes": [
+          {
+            "detail": "The source sees Liberty as the most talented/resource-rich CUSA program but does not trust recent form enough to make a futures or win-total play.",
+            "label": "Core Thesis",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "Ethan Vasko returns but is in a three-man competition with Deshawn Purdie and Jaylen Henderson; the run game and offensive line are expected to be better.",
+            "label": "Offense Outlook",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "The front must generate more pressure and the secondary is inexperienced after turnover.",
+            "label": "Defense Outlook",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          }
+        ],
+        "feldman_freaks": [],
+        "key_players": [
+          {
+            "detail": "QB Returning QB in a three-man competition.",
+            "label": "Ethan Vasko",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "RB Transfer back expected to power the run game.",
+            "label": "Kanye Udoh",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "WR Projected No. 1 receiver.",
+            "label": "Makai Jackson",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          },
+          {
+            "detail": "DB Transfer in the rebuilt secondary.",
+            "label": "Izaiah Guy",
+            "source": "Action Network 2026 Conference USA preseason preview"
+          }
+        ],
+        "team": "Liberty"
+      },
+      "current_availability_verified": false,
+      "season": 2026,
+      "warning": "Historical preseason context only; item attribution retained, original date may be unknown. Never evidence of current player availability."
+    },
+    "ratings": {
+      "opponent_adjusted": {
+        "ppa": {
+          "defense_allowed": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": -0.01802871230995169
+          },
+          "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
+          "league_mean": 0.09959856632477036,
+          "offense": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.13572467245120903
+          }
+        },
+        "successRate": {
+          "defense_allowed": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "fraction",
+            "value": -0.024203745098146406
+          },
+          "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
+          "league_mean": 0.41578846646987455,
+          "offense": {
+            "available": true,
+            "games": 11,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.07938766147989954
+          }
+        }
+      },
+      "overall": {
+        "available": false,
+        "reason": "The approved margin model has no standalone overall team power rating; do not substitute legacy capsule ratings",
+        "value": null
+      },
+      "pgwp": {
+        "actual_minus_expected_wins": 0.6681630173698068,
+        "actual_wins": 10,
+        "available": true,
+        "expected_wins": 9.331836982630193,
+        "games": 11,
+        "note": "Descriptive postgame win probability; not a pregame win forecast or automatic regression adjustment"
+      },
+      "strength_of_schedule": {
+        "ppa": {
+          "mean_opponent_defense_allowed": {
+            "available": true,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.0878940721653768
+          },
+          "mean_opponent_offense": {
+            "available": true,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": -0.07831119565839234
+          },
+          "role": "Diagnostic only; not an extra margin adjustment"
+        },
+        "successRate": {
+          "mean_opponent_defense_allowed": {
+            "available": true,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.03480672190674314
+          },
+          "mean_opponent_offense": {
+            "available": true,
+            "reason": null,
+            "unit": "fraction",
+            "value": -0.028961008025311794
+          },
+          "role": "Diagnostic only; not an extra margin adjustment"
+        }
+      }
+    },
+    "schedule_context": {
+      "days_between_kickoffs": {
+        "available": true,
+        "reason": null,
+        "unit": "days",
+        "value": 6.208333333333333
+      },
+      "motivation": {
+        "available": false,
+        "reason": "Look-ahead/letdown is interpretation, never a verified fact or automatic adjustment",
+        "value": null
+      },
+      "next_opponent": null,
+      "observed_at": "2026-11-29T08:17:13.724164+00:00",
+      "previous_opponent": {
+        "completed": true,
+        "game_id": "401871063",
+        "home_away": "away",
+        "kickoff": "2026-11-28T19:00:00.000Z",
+        "kickoff_time_tbd": false,
+        "opponent": "Missouri State",
+        "opponent_id": "2623",
+        "venue": "Plaster Sports Complex"
+      },
+      "source_url": "https://api.collegefootballdata.com/games",
+      "travel_distance": {
+        "available": false,
+        "reason": "Travel itinerary and routing are not captured",
+        "value": null
+      }
+    },
+    "tendencies": {
+      "attempts": 706.0,
+      "drives_per_game": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "drives/game",
+        "value": 10.909090909090908
+      },
+      "note": "Box rushing/pass attempts; sacks, scrambles and kneels unresolved. FBS games only.",
+      "pass_share": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "fraction",
+        "value": 0.35127478753541075
+      },
+      "plays_per_game": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "plays/game",
+        "value": 65.27272727272727
+      },
+      "run_share": {
+        "available": true,
+        "games": 11,
+        "reason": null,
+        "unit": "fraction",
+        "value": 0.6487252124645893
+      },
+      "seconds_per_snap": {
+        "available": false,
+        "reason": "Not captured; volume is not clock tempo",
+        "value": null
+      }
+    }
+  },
+  "immutable_slate_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/slate.html",
+  "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869535.json",
+  "kickoff": "2026-12-05T00:00:00.000Z",
+  "kickoff_central": "2026-12-04T18:00:00-06:00",
+  "kickoff_time_tbd": false,
+  "kind": "game",
+  "limitations": [
+    "No verified current injury/QB/OL or weather information; sportsbook update time and spread odds unavailable.",
+    "Approved model forecasts margin only; scores and model total unavailable. Tempo is descriptive, never a projection input."
+  ],
+  "line_movement": {
+    "available": false,
+    "reason": "Comparable timestamped observations have not been linked; never infer movement from spreadOpen",
+    "value": null
+  },
+  "manifest_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/manifest.json",
+  "market": {
+    "book_updated_at": null,
+    "formatted_spread": "Liberty -13.5",
+    "fresh": true,
+    "freshness": {
+      "age_seconds": 4.343608,
+      "evaluated_at": "2026-11-29T08:17:34.602523Z",
+      "max_age_seconds": 7200,
+      "observed_at": "2026-11-29T08:17:30.258915+00:00",
+      "refresh_failed": false,
+      "status": "fresh",
+      "warning": null
+    },
+    "pregame_observation": true,
+    "provider": "DraftKings",
+    "retrieved_at": "2026-11-29T08:17:30.258915+00:00",
+    "selection_policy": "DraftKings, FanDuel, Bovada, BetMGM, Caesars; other named providers alphabetically; consensus last",
+    "sign_crosscheck": true,
+    "source": "CFBD /lines",
+    "source_url": "https://api.collegefootballdata.com/lines",
+    "spread_home": -13.5,
+    "spread_odds_away": null,
+    "spread_odds_home": null,
+    "timing_note": "Observed at retrieval; sportsbook update time and spread-bet odds unavailable",
+    "total": 52.5
+  },
+  "market_snapshot_timestamp": "2026-11-29T08:17:30.258915+00:00",
+  "market_spread_home": -13.5,
+  "market_total": 52.5,
+  "model": {
+    "home_field_points": 2.491565613957782,
+    "id": "cfb_remaining_2026_owner_handicapping",
+    "lifecycle": "Candidate; owner-approved existing model; no statistical promotion",
+    "market_in_prediction_features": false,
+    "model_total_supported": false,
+    "version": "ed56e1ea90f1592038713da5e0adc9b1694ba36c2386e748195fdf019d7b635d"
+  },
+  "model_available": true,
+  "model_preferred_side": "Liberty",
+  "model_spread_home": -16.850097678624955,
+  "model_total": null,
+  "model_total_availability": "unsupported_margin_only_model",
+  "model_unavailable_reason": null,
+  "opening_line": {
+    "available": false,
+    "reason": "No verified timestamped opening observation; provider spreadOpen alone does not establish opening chronology",
+    "value": null
+  },
+  "possessions": {
+    "away_offense_vs_home_defense": {
+      "defense_team_id": "2335",
+      "finishing_drives": {
+        "available": false,
+        "reason": "No current reconciled points-per-scoring-opportunity metric in the approved input",
+        "value": null
+      },
+      "metrics": {
+        "explosiveness": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 117,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 59,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.3373330525931695
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 107,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 54,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.1856592037874094
+          }
+        },
+        "passingPlays_explosiveness": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 82,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 91,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.6101144301733783
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 116,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 46,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.439601920631975
+          }
+        },
+        "passingPlays_ppa": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 29,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 64,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.061635321208065474
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 76,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 73,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.16129229402462325
+          }
+        },
+        "passingPlays_successRate": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 21,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 36,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.36818239724113716
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 51,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 96,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.4314289128543933
+          }
+        },
+        "ppa": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 26,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 87,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.00373229880605254
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 68,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 55,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.10401990141338872
+          }
+        },
+        "rushingPlays_explosiveness": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 65,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 66,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 0.9444331204159057
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 66,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 13,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 0.9515123506174568
+          }
+        },
+        "rushingPlays_ppa": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 31,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 99,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": -0.0396614813342553
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 79,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 27,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.02501486263991669
+          }
+        },
+        "rushingPlays_successRate": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 12,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 79,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.34105140053820404
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 27,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 33,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.4567856595166558
+          }
+        },
+        "successRate": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 15,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 67,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.36121640704189606
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 37,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 53,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.4436531431963382
+          }
+        }
+      },
+      "narrative": "Passing: Jacksonville State generates 0.161 PPA/play with 43.1% success; Liberty allows 0.062 PPA/play and 36.8% success. Rushing: Jacksonville State generates 0.025 PPA/play with 45.7% success; Liberty allows -0.040 PPA/play and 34.1% success. Reported run share 55.5% of 672 box attempts (sacks/kneels unresolved). PGWP expected wins 6.99 vs 8 actual across 11 covered games; luck gap +1.01 wins. Tempo context: 62.2 reported offensive plays and 10.5 drives/game (11 games); descriptive volume, not seconds/snap or possession-model inputs. Opponent-adjusted PPA: Jacksonville State offense -0.051 vs Liberty defensive allowance -0.018, deviations from league mean. Schedule context: opponents' fitted offense -0.069, allowed-efficiency +0.062 PPA (positive offense = stronger; lower allowed = tougher).",
+      "offense_team_id": "55"
+    },
+    "home_offense_vs_away_defense": {
+      "defense_team_id": "55",
+      "finishing_drives": {
+        "available": false,
+        "reason": "No current reconciled points-per-scoring-opportunity metric in the approved input",
+        "value": null
+      },
+      "metrics": {
+        "explosiveness": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 4,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 104,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.0950438103473639
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 100,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 105,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.200043618584277
+          }
+        },
+        "passingPlays_explosiveness": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 4,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 86,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.2806746747385904
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 54,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 75,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 1.6130253386835331
+          }
+        },
+        "passingPlays_ppa": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 26,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 71,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.055336994760558235
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 11,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 77,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.4346343019455646
+          }
+        },
+        "passingPlays_successRate": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 44,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 71,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.3914372315144415
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 17,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 95,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.4849965763798321
+          }
+        },
+        "ppa": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 47,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 71,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.05877758387178935
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 4,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 63,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.3334432952567382
+          }
+        },
+        "rushingPlays_explosiveness": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 55,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 122,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 0.9177699213611582
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 64,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 58,
+            "reason": null,
+            "unit": "PPA/successful play",
+            "value": 0.9527861016598989
+          }
+        },
+        "rushingPlays_ppa": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 82,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 70,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.07304712944575247
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 1,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 26,
+            "reason": null,
+            "unit": "PPA/play",
+            "value": 0.2662717728721149
+          }
+        },
+        "rushingPlays_successRate": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 67,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 61,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.41920050089903194
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 1,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 32,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.5601143156223616
+          }
+        },
+        "successRate": {
+          "defense_allowed": {
+            "available": true,
+            "current_rank": 55,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": false,
+            "previous_rank_population": 136,
+            "previous_season_rank": 76,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.4065162297225944
+          },
+          "offense": {
+            "available": true,
+            "current_rank": 1,
+            "current_rank_population": 138,
+            "expected_games": 11,
+            "games": 11,
+            "higher_is_better": true,
+            "previous_rank_population": 136,
+            "previous_season_rank": 50,
+            "reason": null,
+            "unit": "fraction",
+            "value": 0.5364068682684583
+          }
+        }
+      },
+      "narrative": "Passing: Liberty generates 0.435 PPA/play with 48.5% success; Jacksonville State allows 0.055 PPA/play and 39.1% success. Rushing: Liberty generates 0.266 PPA/play with 56.0% success; Jacksonville State allows 0.073 PPA/play and 41.9% success. Reported run share 64.9% of 706 box attempts (sacks/kneels unresolved). PGWP expected wins 9.33 vs 10 actual across 11 covered games; luck gap +0.67 wins. Tempo context: 65.3 reported offensive plays and 10.9 drives/game (11 games); descriptive volume, not seconds/snap or possession-model inputs. Opponent-adjusted PPA: Liberty offense +0.136 vs Jacksonville State defensive allowance +0.023, deviations from league mean. Schedule context: opponents' fitted offense -0.078, allowed-efficiency +0.088 PPA (positive offense = stronger; lower allowed = tougher).",
+      "offense_team_id": "2335"
+    }
+  },
+  "prior_contribution_unit": "points to projected home margin; joint matchup terms, not standalone team ratings",
+  "prior_season_margin_contributions": {
+    "prior_defense_PPA": -0.335980287249364,
+    "prior_defense_success": 0.0444218760523628,
+    "prior_offense_PPA": 0.4610253474543365,
+    "prior_offense_success": 0.5118154506879543
+  },
+  "quality_flags": [],
+  "rest_differential_home_days": {
+    "available": true,
+    "reason": null,
+    "unit": "days",
+    "value": 0.0625
+  },
+  "result": {
+    "away_points": null,
+    "completed": false,
+    "home_points": null,
+    "source_observed_at": "2026-11-29T08:17:13.724164+00:00"
+  },
+  "schema_version": "1.0.0",
+  "scope": "daily_window",
+  "season": 2026,
+  "season_type": "mixed",
+  "slate_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/index.html",
+  "snapshot_id": "6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218",
+  "source_snapshot_digest": "37a3c701e9afd9dfceb4d57a47bce39a40ad5e84697a97dfe97c8c68bc06356c",
+  "sources": [
+    {
+      "family": "games",
+      "observed_at": "2026-11-29T08:17:13.724164+00:00",
+      "sha256": "9b4247e0468c8ba216a51f7ee263f5bfc288c57e83e09a722d49960879426cb9",
+      "url": "https://api.collegefootballdata.com/games"
+    },
+    {
+      "family": "teams",
+      "observed_at": "2026-11-29T08:17:14.336568+00:00",
+      "sha256": "3d81870ba2c5b55ba527248c4306faaa151ddf01aa739960f27b42be45b4aabb",
+      "url": "https://api.collegefootballdata.com/teams"
+    },
+    {
+      "family": "advanced_games",
+      "observed_at": "2026-11-29T08:17:23.544544+00:00",
+      "sha256": "73a6fb5f9c29037e5901c3532f16a82a2eb4e290fee399684a2c90f7a82d3876",
+      "url": "https://api.collegefootballdata.com/stats/game/advanced"
+    }
+  ],
+  "spread_difference_home": 3.350097678624955,
+  "stable_json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/games/401869535.json",
+  "status": "scheduled",
+  "status_observed_at": "2026-11-29T08:17:13.724164+00:00",
+  "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869535.html",
+  "venue": {
+    "id": "3992",
+    "location": {
+      "city": "Lynchburg",
+      "countryCode": "US",
+      "dome": false,
+      "grass": false,
+      "latitude": 37.3544305,
+      "longitude": -79.1750239,
+      "state": "VA",
+      "timezone": "America/New_York"
+    },
+    "location_available": true,
+    "name": "Williams Stadium (VA)",
+    "neutral_site": false,
+    "source_url": "https://api.collegefootballdata.com/games"
+  },
+  "weather": {
+    "available": false,
+    "reason": "No sourced timestamped forecast in this capture; research current venue forecast on demand",
+    "value": null
+  },
+  "web_manifest_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/manifest.json",
+  "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869535.json",
+  "week": 14
+}
