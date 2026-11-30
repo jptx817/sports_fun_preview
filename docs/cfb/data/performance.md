@@ -1,11 +1,11 @@
 # CFB forecast performance
 
-Generated: 2026-11-29T08:17:38.339046+00:00
+Generated: 2026-11-30T08:14:01.975719+00:00
 Original forecasts and actual results; registered parameters unchanged.
 
 ## New registered-window forecasts since the November 20 checkpoint
 
-Forecasts: 90; graded: 84; pending: 5; revised kickoffs excluded: 1.
+Forecasts: 94; graded: 84; pending: 8; revised kickoffs excluded: 2.
 Margin MAE: 11.648479968381853; RMSE: 15.47747603178651; signed prediction-minus-actual bias: -1.1297163088603344.
 Unpriced model-direction W/L/P: {'W': 42, 'L': 34, 'P': 1}. No priced returns evaluated.
 

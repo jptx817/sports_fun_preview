@@ -1,0 +1,767 @@
+{
+  "central_date": "2026-11-30",
+  "conventions": {
+    "aggregation": "Raw matchup values are equal-game means against FBS opponents, completed before cutoff. Rank 1 is best: higher offense, lower defensive allowance. Prior ranks use the prior season FBS pool.",
+    "difference": "market_spread_home minus model_spread_home; positive favors home against the observed spread, negative favors away. Not a cover probability or validated betting edge.",
+    "market": "Named provider observed through CFBD; timestamp is retrieval, not sportsbook update time. Quotes are snapshots, never implied live. Odds are unavailable.",
+    "missing": "Null means unavailable, with an availability/reason field. Missing values must never be read as zero.",
+    "ratings": "Opponent-adjusted PPA/play and success fractions, deviations from league mean. Higher offense is better; lower defensive allowance is better. Not power-rating points.",
+    "spreads": "Points, home perspective: negative favors home; positive favors away.",
+    "tempo": "Reported offensive plays/drives per game; descriptive volume, not seconds per snap or a projection input.",
+    "time": "ISO 8601 timestamps include offsets. Central display uses America/Chicago, including daylight saving changes."
+  },
+  "coverage": {
+    "complete_matchup_statistics": 10,
+    "games": 10,
+    "market_spreads": 10,
+    "model_forecasts": 9
+  },
+  "cutoffs": {
+    "advanced_statistics": "2026-11-30T08:13:44.340831+00:00",
+    "market_snapshot": "2026-11-30T08:13:53.715252+00:00",
+    "meaning": "Receipt upper bounds and prediction information cutoff, not claims of provider publication time.",
+    "prediction_information": "2026-11-30T08:13:58.168791Z",
+    "ratings": "2026-11-30T08:13:34.774086+00:00",
+    "results": "2026-11-30T08:13:34.774086+00:00"
+  },
+  "delivery_mode": "briefing",
+  "games": [
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "TOL",
+        "classification": "fbs",
+        "conference": "Mid-American",
+        "id": "2649",
+        "name": "Toledo"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869536",
+      "home_team": {
+        "abbreviation": "BUF",
+        "classification": "fbs",
+        "conference": "Mid-American",
+        "id": "2084",
+        "name": "Buffalo"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.json",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "kickoff_central": "2026-12-05T11:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": 7.5,
+      "market_total": 49.5,
+      "model_preferred_side": "Toledo",
+      "model_spread_home": 19.206060805969933,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": -11.706060805969933,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.html",
+      "venue": {
+        "id": "3727",
+        "location": null,
+        "location_available": false,
+        "name": "Ford Field",
+        "neutral_site": true,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "UNT",
+        "classification": "fbs",
+        "conference": "American Athletic",
+        "id": "249",
+        "name": "North Texas"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869532",
+      "home_team": {
+        "abbreviation": "UTSA",
+        "classification": "fbs",
+        "conference": "American Athletic",
+        "id": "2636",
+        "name": "UTSA"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869532.json",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "kickoff_central": "2026-12-05T19:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -7.5,
+      "market_total": 54.5,
+      "model_preferred_side": "North Texas",
+      "model_spread_home": 2.4276238805875323,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": -9.927623880587532,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869532.html",
+      "venue": {
+        "id": "3604",
+        "location": {
+          "city": "San Antonio",
+          "countryCode": "US",
+          "dome": true,
+          "grass": false,
+          "latitude": 29.4169834,
+          "longitude": -98.4788143,
+          "state": "TX",
+          "timezone": "America/Chicago"
+        },
+        "location_available": true,
+        "name": "Alamodome",
+        "neutral_site": false,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869532.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "JXST",
+        "classification": "fbs",
+        "conference": "Conference USA",
+        "id": "55",
+        "name": "Jacksonville State"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869535",
+      "home_team": {
+        "abbreviation": "LIB",
+        "classification": "fbs",
+        "conference": "Conference USA",
+        "id": "2335",
+        "name": "Liberty"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869535.json",
+      "kickoff": "2026-12-04T23:00:00.000Z",
+      "kickoff_central": "2026-12-04T17:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -13.5,
+      "market_total": 51.5,
+      "model_preferred_side": "Liberty",
+      "model_spread_home": -16.791384190708047,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": 3.2913841907080474,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869535.html",
+      "venue": {
+        "id": "3992",
+        "location": {
+          "city": "Lynchburg",
+          "countryCode": "US",
+          "dome": false,
+          "grass": false,
+          "latitude": 37.3544305,
+          "longitude": -79.1750239,
+          "state": "VA",
+          "timezone": "America/New_York"
+        },
+        "location_available": true,
+        "name": "Williams Stadium (VA)",
+        "neutral_site": false,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869535.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "WAKE",
+        "classification": "fbs",
+        "conference": "ACC",
+        "id": "154",
+        "name": "Wake Forest"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401858318",
+      "home_team": {
+        "abbreviation": "MIA",
+        "classification": "fbs",
+        "conference": "ACC",
+        "id": "2390",
+        "name": "Miami"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401858318.json",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "kickoff_central": "2026-12-05T11:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -3.0,
+      "market_total": 58.5,
+      "model_preferred_side": "Miami",
+      "model_spread_home": -5.757270910520733,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": 2.7572709105207327,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401858318.html",
+      "venue": {
+        "id": "3628",
+        "location": null,
+        "location_available": false,
+        "name": "Bank of America Stadium",
+        "neutral_site": true,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401858318.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "TEX",
+        "classification": "fbs",
+        "conference": "SEC",
+        "id": "251",
+        "name": "Texas"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869545",
+      "home_team": {
+        "abbreviation": "UGA",
+        "classification": "fbs",
+        "conference": "SEC",
+        "id": "61",
+        "name": "Georgia"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869545.json",
+      "kickoff": "2026-12-05T21:00:00.000Z",
+      "kickoff_central": "2026-12-05T15:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -9.5,
+      "market_total": 44.5,
+      "model_preferred_side": "Texas",
+      "model_spread_home": -7.947420776290887,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": -1.5525792237091132,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869545.html",
+      "venue": {
+        "id": "5348",
+        "location": null,
+        "location_available": false,
+        "name": "Mercedes-Benz Stadium",
+        "neutral_site": true,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869545.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "IU",
+        "classification": "fbs",
+        "conference": "Big Ten",
+        "id": "84",
+        "name": "Indiana"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869534",
+      "home_team": {
+        "abbreviation": "UCLA",
+        "classification": "fbs",
+        "conference": "Big Ten",
+        "id": "26",
+        "name": "UCLA"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869534.json",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "kickoff_central": "2026-12-05T19:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": 13.5,
+      "market_total": 38.5,
+      "model_preferred_side": "Indiana",
+      "model_spread_home": 14.891824930013835,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": -1.3918249300138346,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869534.html",
+      "venue": {
+        "id": "3812",
+        "location": null,
+        "location_available": false,
+        "name": "Lucas Oil Stadium",
+        "neutral_site": true,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869534.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "SDSU",
+        "classification": "fbs",
+        "conference": "Pac-12",
+        "id": "21",
+        "name": "San Diego State"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869542",
+      "home_team": {
+        "abbreviation": "BOIS",
+        "classification": "fbs",
+        "conference": "Pac-12",
+        "id": "68",
+        "name": "Boise State"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869542.json",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "kickoff_central": "2026-12-04T19:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -16.5,
+      "market_total": 57.5,
+      "model_preferred_side": "Boise State",
+      "model_spread_home": -17.577966287902438,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": 1.0779662879024379,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869542.html",
+      "venue": {
+        "id": "3653",
+        "location": {
+          "city": "Boise",
+          "countryCode": "US",
+          "dome": false,
+          "grass": false,
+          "latitude": 43.6028839,
+          "longitude": -116.1958882,
+          "state": "ID",
+          "timezone": "America/Boise"
+        },
+        "location_available": true,
+        "name": "Albertsons Stadium",
+        "neutral_site": false,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869542.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "LT",
+        "classification": "fbs",
+        "conference": "Sun Belt",
+        "id": "2348",
+        "name": "Louisiana Tech"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869546",
+      "home_team": {
+        "abbreviation": "GASO",
+        "classification": "fbs",
+        "conference": "Sun Belt",
+        "id": "290",
+        "name": "Georgia Southern"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869546.json",
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "kickoff_central": "2026-12-04T18:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -3.0,
+      "market_total": 51.5,
+      "model_preferred_side": "Georgia Southern",
+      "model_spread_home": -3.880823078456952,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": 0.880823078456952,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869546.html",
+      "venue": {
+        "id": "3608",
+        "location": {
+          "city": "Statesboro",
+          "countryCode": "US",
+          "dome": false,
+          "grass": false,
+          "latitude": 32.4122471,
+          "longitude": -81.7849296,
+          "state": "GA",
+          "timezone": "America/New_York"
+        },
+        "location_available": true,
+        "name": "Allen E. Paulson Stadium",
+        "neutral_site": false,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869546.json"
+    },
+    {
+      "assessment": {
+        "classification": "Watch",
+        "reason": "Review current personnel, weather and a source-qualified line before acting",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": true,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "TTU",
+        "classification": "fbs",
+        "conference": "Big 12",
+        "id": "2641",
+        "name": "Texas Tech"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401869533",
+      "home_team": {
+        "abbreviation": "UTAH",
+        "classification": "fbs",
+        "conference": "Big 12",
+        "id": "254",
+        "name": "Utah"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869533.json",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "kickoff_central": "2026-12-04T19:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -2.5,
+      "market_total": 61.5,
+      "model_preferred_side": "Utah",
+      "model_spread_home": -3.151755189871313,
+      "model_total": null,
+      "quality_flags": [],
+      "spread_difference_home": 0.651755189871313,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869533.html",
+      "venue": {
+        "id": "3687",
+        "location": null,
+        "location_available": false,
+        "name": "AT&T Stadium",
+        "neutral_site": true,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869533.json"
+    },
+    {
+      "assessment": {
+        "classification": "Pass",
+        "reason": "No eligible upcoming supported comparison",
+        "role": "Unreviewed foundation; final classification requires on-demand handicap"
+      },
+      "availability": {
+        "complete_matchup_statistics": true,
+        "current_personnel": false,
+        "line_movement": false,
+        "market": true,
+        "model": false,
+        "opening_line": false,
+        "weather": false
+      },
+      "away_team": {
+        "abbreviation": "NDSU",
+        "classification": "fbs",
+        "conference": "Mountain West",
+        "id": "2449",
+        "name": "North Dakota State"
+      },
+      "freshness": {
+        "age_seconds": 4.453539,
+        "evaluated_at": "2026-11-30T08:13:58.168791Z",
+        "max_age_seconds": 7200,
+        "observed_at": "2026-11-30T08:13:53.715252+00:00",
+        "refresh_failed": false,
+        "status": "fresh",
+        "warning": null
+      },
+      "game_id": "401874049",
+      "home_team": {
+        "abbreviation": "UNM",
+        "classification": "fbs",
+        "conference": "Mountain West",
+        "id": "167",
+        "name": "New Mexico"
+      },
+      "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401874049.json",
+      "kickoff": "2026-12-05T02:00:00.000Z",
+      "kickoff_central": "2026-12-04T20:00:00-06:00",
+      "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+      "market_source": "DraftKings",
+      "market_spread_home": -7.0,
+      "market_total": 39.5,
+      "model_preferred_side": null,
+      "model_spread_home": null,
+      "model_total": null,
+      "quality_flags": [
+        "Model unavailable: prior_team_core_efficiency_missing"
+      ],
+      "spread_difference_home": null,
+      "status": "scheduled",
+      "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401874049.html",
+      "venue": {
+        "id": "3971",
+        "location": {
+          "city": "Albuquerque",
+          "countryCode": "US",
+          "dome": false,
+          "grass": false,
+          "latitude": 35.0669479,
+          "longitude": -106.6283225,
+          "state": "NM",
+          "timezone": "America/Denver"
+        },
+        "location_available": true,
+        "name": "University Stadium (NM)",
+        "neutral_site": false,
+        "source_url": "https://api.collegefootballdata.com/games"
+      },
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401874049.json"
+    }
+  ],
+  "generated_at": "2026-11-30T08:13:58.168791Z",
+  "immutable_slate_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/slate.html",
+  "kind": "weekly",
+  "latest_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/latest.json",
+  "limitations": [
+    "Market receipts show observation time, not book update time or executable odds.",
+    "No validated model total or score projection; no current verified availability/weather.",
+    "Snapshot status updates require a refresh; the browser suppresses pregame review once kickoff passes."
+  ],
+  "manifest_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/manifest.json",
+  "model": {
+    "home_field_points": 2.491565613957782,
+    "id": "cfb_remaining_2026_owner_handicapping",
+    "lifecycle": "Candidate; owner-approved existing model; no statistical promotion",
+    "market_in_prediction_features": false,
+    "model_total_supported": false,
+    "version": "ed56e1ea90f1592038713da5e0adc9b1694ba36c2386e748195fdf019d7b635d"
+  },
+  "ranking_note": "Rank upcoming games by defensible matchup support and reviewed uncertainty; gap size is an investigation order, never an automatic Play.",
+  "schema_version": "1.0.0",
+  "scope": "daily_window",
+  "season": 2026,
+  "season_type": "mixed",
+  "slate_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/index.html",
+  "snapshot_id": "ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce",
+  "source_snapshot_digest": "d07ad06d55f8a5241dd523968ff3070fd2f1a40257a161554ffc081346b84b35",
+  "sources": [
+    {
+      "family": "games",
+      "observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "sha256": "c1b2f603a9549d324cbab969020a4726c4bba45318d7dc421e800f3bf654ee19",
+      "url": "https://api.collegefootballdata.com/games"
+    },
+    {
+      "family": "teams",
+      "observed_at": "2026-11-30T08:13:35.361820+00:00",
+      "sha256": "3d81870ba2c5b55ba527248c4306faaa151ddf01aa739960f27b42be45b4aabb",
+      "url": "https://api.collegefootballdata.com/teams"
+    },
+    {
+      "family": "advanced_games",
+      "observed_at": "2026-11-30T08:13:44.340831+00:00",
+      "sha256": "b25960644a2d1f7099d80f81925c64192be0e780d48575f0978ba70e3753ea01",
+      "url": "https://api.collegefootballdata.com/stats/game/advanced"
+    }
+  ],
+  "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/index.html",
+  "web_manifest_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/manifest.json",
+  "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/latest.json",
+  "week": 14
+}

@@ -1,19 +1,19 @@
-# Sports Fun CFB slate · 2026-11-29
+# Sports Fun CFB slate · 2026-11-30
 
-- Season 2026, Daily 2026-11-29; next seven Central dates · snapshot `6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218`
-- Published (UTC, prepared for deployment) 2026-11-29T08:17:38.184308+00:00
-- Model data as of 2026-11-29T08:17:34.602523Z
+- Season 2026, Daily 2026-11-30; next seven Central dates · snapshot `ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce`
+- Published (UTC, prepared for deployment) 2026-11-30T08:14:01.791441+00:00
+- Model data as of 2026-11-30T08:13:58.168791Z
 - Model `cfb_remaining_2026_owner_handicapping` · registration `ed56e1ea90f1592038713da5e0adc9b1694ba36c2386e748195fdf019d7b635d` · fixed HFA 2.491565613957782 points
-- Next seven Central dates, daily refresh · 5 games · 5 model forecasts · 4 observed spreads · 5 complete matchups
+- Next seven Central dates, daily refresh · 10 games · 9 model forecasts · 10 observed spreads · 10 complete matchups
 
-Current slate window in America/Chicago is 2026-11-29 through 2026-11-29 inclusive. Outside that window, fetch the live index again with the Central date in `?as_of=YYYY-MM-DD`. If it still shows an expired edition, treat the current slate as unavailable. Exclude games after kickoff from upcoming-game answers.
+Current slate window in America/Chicago is 2026-11-30 through 2026-11-30 inclusive. Outside that window, fetch the live index again with the Central date in `?as_of=YYYY-MM-DD`. If it still shows an expired edition, treat the current slate as unavailable. Exclude games after kickoff from upcoming-game answers.
 
 ## Data cutoffs
 
-- Results as of 2026-11-29T08:17:13.724164+00:00
-- Advanced statistics as of 2026-11-29T08:17:23.544544+00:00
-- Ratings as of 2026-11-29T08:17:13.724164+00:00
-- Market snapshot as of 2026-11-29T08:17:30.258915+00:00
+- Results as of 2026-11-30T08:13:34.774086+00:00
+- Advanced statistics as of 2026-11-30T08:13:44.340831+00:00
+- Ratings as of 2026-11-30T08:13:34.774086+00:00
+- Market snapshot as of 2026-11-30T08:13:53.715252+00:00
 
 ## Kickoffs and spreads
 
@@ -25,10 +25,15 @@ If a pinned game link is unavailable to web retrieval, open `https://raw.githubu
 
 | Game | Kickoff CT | Model home | Observed home | Difference | Market source and observation (UTC) | At publication |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| [Jacksonville State at Liberty (401869535)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869535.md) | 2026-12-04T18:00:00-06:00 | -16.85 | -13.50 | +3.35 | DraftKings · 2026-11-29T08:17:30.258915+00:00 | fresh |
-| [Texas Tech at Utah (401869533)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869533.md) | 2026-12-04T19:00:00-06:00 | -2.96 | -2.50 | +0.46 | DraftKings · 2026-11-29T08:17:30.258915+00:00 | fresh |
-| [San Diego State at Boise State (401869542)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869542.md) | 2026-12-04T19:00:00-06:00 | -17.52 | -16.50 | +1.02 | DraftKings · 2026-11-29T08:17:30.258915+00:00 | fresh |
-| [Wake Forest at Miami (401858318)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401858318.md) | 2026-12-05T11:00:00-06:00 | -5.60 | -3.00 | +2.60 | DraftKings · 2026-11-29T08:17:30.258915+00:00 | fresh |
-| [Toledo at Buffalo (401869536)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869536.md) | 2026-12-05T11:00:00-06:00 | +19.20 | Unavailable | Unavailable | Unavailable · Unavailable | unavailable |
+| [Jacksonville State at Liberty (401869535)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869535.md) | 2026-12-04T17:00:00-06:00 | -16.79 | -13.50 | +3.29 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [Louisiana Tech at Georgia Southern (401869546)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869546.md) | 2026-12-04T18:00:00-06:00 | -3.88 | -3.00 | +0.88 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [Texas Tech at Utah (401869533)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869533.md) | 2026-12-04T19:00:00-06:00 | -3.15 | -2.50 | +0.65 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [San Diego State at Boise State (401869542)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869542.md) | 2026-12-04T19:00:00-06:00 | -17.58 | -16.50 | +1.08 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [North Dakota State at New Mexico (401874049)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401874049.md) | 2026-12-04T20:00:00-06:00 | Unavailable | -7.00 | Unavailable | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [Wake Forest at Miami (401858318)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401858318.md) | 2026-12-05T11:00:00-06:00 | -5.76 | -3.00 | +2.76 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [Toledo at Buffalo (401869536)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.md) | 2026-12-05T11:00:00-06:00 | +19.21 | +7.50 | -11.71 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [Texas at Georgia (401869545)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869545.md) | 2026-12-05T15:00:00-06:00 | -7.95 | -9.50 | -1.55 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [North Texas at UTSA (401869532)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869532.md) | 2026-12-05T19:00:00-06:00 | +2.43 | -7.50 | -9.93 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
+| [Indiana at UCLA (401869534)](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869534.md) | 2026-12-05T19:00:00-06:00 | +14.89 | +13.50 | -1.39 | DraftKings · 2026-11-30T08:13:53.715252+00:00 | fresh |
 
-[Full-precision weekly JSON](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/latest.json)
+[Full-precision weekly JSON](https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/latest.json)

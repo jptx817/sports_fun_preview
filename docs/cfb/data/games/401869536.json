@@ -1,14 +1,14 @@
 {
   "assessment": {
-    "classification": "Pass",
-    "reason": "No eligible upcoming supported comparison",
+    "classification": "Watch",
+    "reason": "Review current personnel, weather and a source-qualified line before acting",
     "role": "Unreviewed foundation; final classification requires on-demand handicap"
   },
   "availability": {
     "complete_matchup_statistics": true,
     "current_personnel": false,
     "line_movement": false,
-    "market": false,
+    "market": true,
     "model": true,
     "opening_line": false,
     "weather": false
@@ -51,16 +51,16 @@
             "games": 11,
             "reason": null,
             "unit": "PPA/play",
-            "value": -0.06984460817439021
+            "value": -0.06842549885259079
           },
           "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
-          "league_mean": 0.09959856632477036,
+          "league_mean": 0.09934119812213227,
           "offense": {
             "available": true,
             "games": 11,
             "reason": null,
             "unit": "PPA/play",
-            "value": -0.020124427741724876
+            "value": -0.018528100761282987
           }
         },
         "successRate": {
@@ -69,16 +69,16 @@
             "games": 11,
             "reason": null,
             "unit": "fraction",
-            "value": -0.04536934631406569
+            "value": -0.04365960070519561
           },
           "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
-          "league_mean": 0.41578846646987455,
+          "league_mean": 0.41557056784386276,
           "offense": {
             "available": true,
             "games": 11,
             "reason": null,
             "unit": "fraction",
-            "value": -0.03545581178869071
+            "value": -0.03394374759242603
           }
         }
       },
@@ -88,10 +88,10 @@
         "value": null
       },
       "pgwp": {
-        "actual_minus_expected_wins": 0.591701403260231,
+        "actual_minus_expected_wins": 0.5287228673696518,
         "actual_wins": 9,
         "available": true,
-        "expected_wins": 8.408298596739769,
+        "expected_wins": 8.471277132630348,
         "games": 11,
         "note": "Descriptive postgame win probability; not a pregame win forecast or automatic regression adjustment"
       },
@@ -101,13 +101,13 @@
             "available": true,
             "reason": null,
             "unit": "PPA/play",
-            "value": 0.07322883909435994
+            "value": 0.07173236418493258
           },
           "mean_opponent_offense": {
             "available": true,
             "reason": null,
             "unit": "PPA/play",
-            "value": -0.08471863327937684
+            "value": -0.0863389682286972
           },
           "role": "Diagnostic only; not an extra margin adjustment"
         },
@@ -116,13 +116,13 @@
             "available": true,
             "reason": null,
             "unit": "fraction",
-            "value": 0.03622599582778148
+            "value": 0.034788788508538275
           },
           "mean_opponent_offense": {
             "available": true,
             "reason": null,
             "unit": "fraction",
-            "value": -0.0319661147128808
+            "value": -0.033607812203245525
           },
           "role": "Diagnostic only; not an extra margin adjustment"
         }
@@ -141,7 +141,7 @@
         "value": null
       },
       "next_opponent": null,
-      "observed_at": "2026-11-29T08:17:13.724164+00:00",
+      "observed_at": "2026-11-30T08:13:34.774086+00:00",
       "previous_opponent": {
         "completed": true,
         "game_id": "401866473",
@@ -197,7 +197,7 @@
       }
     }
   },
-  "central_date": "2026-11-29",
+  "central_date": "2026-11-30",
   "conventions": {
     "aggregation": "Raw matchup values are equal-game means against FBS opponents, completed before cutoff. Rank 1 is best: higher offense, lower defensive allowance. Prior ranks use the prior season FBS pool.",
     "difference": "market_spread_home minus model_spread_home; positive favors home against the observed spread, negative favors away. Not a cover probability or validated betting edge.",
@@ -208,19 +208,19 @@
     "tempo": "Reported offensive plays/drives per game; descriptive volume, not seconds per snap or a projection input.",
     "time": "ISO 8601 timestamps include offsets. Central display uses America/Chicago, including daylight saving changes."
   },
-  "counterargument": "A model/market comparison is unavailable; no preferred side is established.",
+  "counterargument": "Buffalo's rushing offense generates 0.112 PPA/play (#40/138) with 38.2% success. Sustained production from that unit could erase the spread disagreement toward Toledo.",
   "cutoffs": {
-    "advanced_statistics": "2026-11-29T08:17:23.544544+00:00",
-    "market_snapshot": "2026-11-29T08:17:30.258915+00:00",
+    "advanced_statistics": "2026-11-30T08:13:44.340831+00:00",
+    "market_snapshot": "2026-11-30T08:13:53.715252+00:00",
     "meaning": "Receipt upper bounds and prediction information cutoff, not claims of provider publication time.",
-    "prediction_information": "2026-11-29T08:17:34.602523Z",
-    "ratings": "2026-11-29T08:17:13.724164+00:00",
-    "results": "2026-11-29T08:17:13.724164+00:00"
+    "prediction_information": "2026-11-30T08:13:58.168791Z",
+    "ratings": "2026-11-30T08:13:34.774086+00:00",
+    "results": "2026-11-30T08:13:34.774086+00:00"
   },
   "delivery_mode": "briefing",
   "display_timezone": "America/Chicago",
   "game_id": "401869536",
-  "generated_at": "2026-11-29T08:17:34.602523Z",
+  "generated_at": "2026-11-30T08:13:58.168791Z",
   "home_team": {
     "abbreviation": "BUF",
     "capsule": {
@@ -259,16 +259,16 @@
             "games": 10,
             "reason": null,
             "unit": "PPA/play",
-            "value": 0.04342223084941688
+            "value": 0.045479685034025115
           },
           "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
-          "league_mean": 0.09959856632477036,
+          "league_mean": 0.09934119812213227,
           "offense": {
             "available": true,
             "games": 10,
             "reason": null,
             "unit": "PPA/play",
-            "value": -0.05735849772323036
+            "value": -0.05555471722666103
           }
         },
         "successRate": {
@@ -277,16 +277,16 @@
             "games": 10,
             "reason": null,
             "unit": "fraction",
-            "value": 0.03479686274678398
+            "value": 0.036555456480608754
           },
           "interpretation": "Deviations from league mean; defense lower allowed is better. Existing approved rating recipe.",
-          "league_mean": 0.41578846646987455,
+          "league_mean": 0.41557056784386276,
           "offense": {
             "available": true,
             "games": 10,
             "reason": null,
             "unit": "fraction",
-            "value": -0.059779320601231034
+            "value": -0.05815413656563615
           }
         }
       },
@@ -309,13 +309,13 @@
             "available": true,
             "reason": null,
             "unit": "PPA/play",
-            "value": 0.05711124931410527
+            "value": 0.055411726499038715
           },
           "mean_opponent_offense": {
             "available": true,
             "reason": null,
             "unit": "PPA/play",
-            "value": -0.05985253904857722
+            "value": -0.06188563877813967
           },
           "role": "Diagnostic only; not an extra margin adjustment"
         },
@@ -324,13 +324,13 @@
             "available": true,
             "reason": null,
             "unit": "fraction",
-            "value": 0.019775032295737897
+            "value": 0.018217506033154893
           },
           "mean_opponent_offense": {
             "available": true,
             "reason": null,
             "unit": "fraction",
-            "value": -0.030904321473505546
+            "value": -0.03263315395996083
           },
           "role": "Diagnostic only; not an extra margin adjustment"
         }
@@ -349,7 +349,7 @@
         "value": null
       },
       "next_opponent": null,
-      "observed_at": "2026-11-29T08:17:13.724164+00:00",
+      "observed_at": "2026-11-30T08:13:34.774086+00:00",
       "previous_opponent": {
         "completed": true,
         "game_id": "401866472",
@@ -405,14 +405,13 @@
       }
     }
   },
-  "immutable_slate_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/slate.html",
-  "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869536.json",
+  "immutable_slate_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/slate.html",
+  "json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.json",
   "kickoff": "2026-12-05T17:00:00.000Z",
   "kickoff_central": "2026-12-05T11:00:00-06:00",
   "kickoff_time_tbd": false,
   "kind": "game",
   "limitations": [
-    "Current market spread unavailable",
     "No verified current injury/QB/OL or weather information; sportsbook update time and spread odds unavailable.",
     "Approved model forecasts margin only; scores and model total unavailable. Tempo is descriptive, never a projection input."
   ],
@@ -421,11 +420,36 @@
     "reason": "Comparable timestamped observations have not been linked; never infer movement from spreadOpen",
     "value": null
   },
-  "manifest_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/manifest.json",
-  "market": null,
-  "market_snapshot_timestamp": null,
-  "market_spread_home": null,
-  "market_total": null,
+  "manifest_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/manifest.json",
+  "market": {
+    "book_updated_at": null,
+    "formatted_spread": "Toledo -7.5",
+    "fresh": true,
+    "freshness": {
+      "age_seconds": 4.453539,
+      "evaluated_at": "2026-11-30T08:13:58.168791Z",
+      "max_age_seconds": 7200,
+      "observed_at": "2026-11-30T08:13:53.715252+00:00",
+      "refresh_failed": false,
+      "status": "fresh",
+      "warning": null
+    },
+    "pregame_observation": true,
+    "provider": "DraftKings",
+    "retrieved_at": "2026-11-30T08:13:53.715252+00:00",
+    "selection_policy": "DraftKings, FanDuel, Bovada, BetMGM, Caesars; other named providers alphabetically; consensus last",
+    "sign_crosscheck": true,
+    "source": "CFBD /lines",
+    "source_url": "https://api.collegefootballdata.com/lines",
+    "spread_home": 7.5,
+    "spread_odds_away": null,
+    "spread_odds_home": null,
+    "timing_note": "Observed at retrieval; sportsbook update time and spread-bet odds unavailable",
+    "total": 49.5
+  },
+  "market_snapshot_timestamp": "2026-11-30T08:13:53.715252+00:00",
+  "market_spread_home": 7.5,
+  "market_total": 49.5,
   "model": {
     "home_field_points": 2.491565613957782,
     "id": "cfb_remaining_2026_owner_handicapping",
@@ -435,8 +459,8 @@
     "version": "ed56e1ea90f1592038713da5e0adc9b1694ba36c2386e748195fdf019d7b635d"
   },
   "model_available": true,
-  "model_preferred_side": null,
-  "model_spread_home": 19.195608598537163,
+  "model_preferred_side": "Toledo",
+  "model_spread_home": 19.206060805969933,
   "model_total": null,
   "model_total_availability": "unsupported_margin_only_model",
   "model_unavailable_reason": null,
@@ -541,7 +565,7 @@
         "passingPlays_successRate": {
           "defense_allowed": {
             "available": true,
-            "current_rank": 82,
+            "current_rank": 83,
             "current_rank_population": 138,
             "expected_games": 10,
             "games": 10,
@@ -554,7 +578,7 @@
           },
           "offense": {
             "available": true,
-            "current_rank": 70,
+            "current_rank": 69,
             "current_rank_population": 138,
             "expected_games": 11,
             "games": 11,
@@ -569,7 +593,7 @@
         "ppa": {
           "defense_allowed": {
             "available": true,
-            "current_rank": 59,
+            "current_rank": 60,
             "current_rank_population": 138,
             "expected_games": 10,
             "games": 10,
@@ -610,7 +634,7 @@
           },
           "offense": {
             "available": true,
-            "current_rank": 43,
+            "current_rank": 42,
             "current_rank_population": 138,
             "expected_games": 11,
             "games": 11,
@@ -653,7 +677,7 @@
         "rushingPlays_successRate": {
           "defense_allowed": {
             "available": true,
-            "current_rank": 93,
+            "current_rank": 95,
             "current_rank_population": 138,
             "expected_games": 10,
             "games": 10,
@@ -666,7 +690,7 @@
           },
           "offense": {
             "available": true,
-            "current_rank": 65,
+            "current_rank": 66,
             "current_rank_population": 138,
             "expected_games": 11,
             "games": 11,
@@ -694,7 +718,7 @@
           },
           "offense": {
             "available": true,
-            "current_rank": 62,
+            "current_rank": 61,
             "current_rank_population": 138,
             "expected_games": 11,
             "games": 11,
@@ -707,7 +731,7 @@
           }
         }
       },
-      "narrative": "Passing: Toledo generates 0.249 PPA/play with 41.2% success; Buffalo allows 0.230 PPA/play and 42.5% success. Rushing: Toledo generates 0.079 PPA/play with 41.6% success; Buffalo allows 0.043 PPA/play and 43.9% success. Reported run share 56.5% of 757 box attempts (sacks/kneels unresolved). PGWP expected wins 8.41 vs 9 actual across 11 covered games; luck gap +0.59 wins. Tempo context: 69.5 reported offensive plays and 12.3 drives/game (11 games); descriptive volume, not seconds/snap or possession-model inputs. Opponent-adjusted PPA: Toledo offense -0.020 vs Buffalo defensive allowance +0.043, deviations from league mean. Schedule context: opponents' fitted offense -0.085, allowed-efficiency +0.073 PPA (positive offense = stronger; lower allowed = tougher).",
+      "narrative": "Passing: Toledo generates 0.249 PPA/play with 41.2% success; Buffalo allows 0.230 PPA/play and 42.5% success. Rushing: Toledo generates 0.079 PPA/play with 41.6% success; Buffalo allows 0.043 PPA/play and 43.9% success. Reported run share 56.5% of 757 box attempts (sacks/kneels unresolved). PGWP expected wins 8.47 vs 9 actual across 11 covered games; luck gap +0.53 wins. Tempo context: 69.5 reported offensive plays and 12.3 drives/game (11 games); descriptive volume, not seconds/snap or possession-model inputs. Opponent-adjusted PPA: Toledo offense -0.019 vs Buffalo defensive allowance +0.045, deviations from league mean. Schedule context: opponents' fitted offense -0.086, allowed-efficiency +0.072 PPA (positive offense = stronger; lower allowed = tougher).",
       "offense_team_id": "2649"
     },
     "home_offense_vs_away_defense": {
@@ -762,7 +786,7 @@
           },
           "offense": {
             "available": true,
-            "current_rank": 47,
+            "current_rank": 46,
             "current_rank_population": 138,
             "expected_games": 10,
             "games": 10,
@@ -842,11 +866,11 @@
             "previous_season_rank": 2,
             "reason": null,
             "unit": "PPA/play",
-            "value": -0.06342679925901762
+            "value": -0.06376877784589105
           },
           "offense": {
             "available": true,
-            "current_rank": 76,
+            "current_rank": 75,
             "current_rank_population": 138,
             "expected_games": 10,
             "games": 10,
@@ -874,7 +898,7 @@
           },
           "offense": {
             "available": true,
-            "current_rank": 31,
+            "current_rank": 30,
             "current_rank_population": 138,
             "expected_games": 10,
             "games": 10,
@@ -898,11 +922,11 @@
             "previous_season_rank": 14,
             "reason": null,
             "unit": "PPA/play",
-            "value": -0.15619354770455976
+            "value": -0.1569396828031927
           },
           "offense": {
             "available": true,
-            "current_rank": 38,
+            "current_rank": 40,
             "current_rank_population": 138,
             "expected_games": 10,
             "games": 10,
@@ -971,7 +995,7 @@
           }
         }
       },
-      "narrative": "Passing: Buffalo generates 0.102 PPA/play with 33.5% success; Toledo allows 0.053 PPA/play and 37.9% success. Rushing: Buffalo generates 0.112 PPA/play with 38.2% success; Toledo allows -0.156 PPA/play and 28.3% success. Reported run share 60.9% of 670 box attempts (sacks/kneels unresolved). PGWP expected wins 5.79 vs 7 actual across 10 covered games; luck gap +1.21 wins. Tempo context: 68.6 reported offensive plays and 12.2 drives/game (10 games); descriptive volume, not seconds/snap or possession-model inputs. Opponent-adjusted PPA: Buffalo offense -0.057 vs Toledo defensive allowance -0.070, deviations from league mean. Schedule context: opponents' fitted offense -0.060, allowed-efficiency +0.057 PPA (positive offense = stronger; lower allowed = tougher).",
+      "narrative": "Passing: Buffalo generates 0.102 PPA/play with 33.5% success; Toledo allows 0.053 PPA/play and 37.9% success. Rushing: Buffalo generates 0.112 PPA/play with 38.2% success; Toledo allows -0.157 PPA/play and 28.3% success. Reported run share 60.9% of 670 box attempts (sacks/kneels unresolved). PGWP expected wins 5.79 vs 7 actual across 10 covered games; luck gap +1.21 wins. Tempo context: 68.6 reported offensive plays and 12.2 drives/game (10 games); descriptive volume, not seconds/snap or possession-model inputs. Opponent-adjusted PPA: Buffalo offense -0.056 vs Toledo defensive allowance -0.068, deviations from league mean. Schedule context: opponents' fitted offense -0.062, allowed-efficiency +0.055 PPA (positive offense = stronger; lower allowed = tougher).",
       "offense_team_id": "2084"
     }
   },
@@ -982,9 +1006,7 @@
     "prior_offense_PPA": -2.9708899714825296,
     "prior_offense_success": -1.6316028620731786
   },
-  "quality_flags": [
-    "Current market spread unavailable"
-  ],
+  "quality_flags": [],
   "rest_differential_home_days": {
     "available": true,
     "reason": null,
@@ -995,40 +1017,40 @@
     "away_points": null,
     "completed": false,
     "home_points": null,
-    "source_observed_at": "2026-11-29T08:17:13.724164+00:00"
+    "source_observed_at": "2026-11-30T08:13:34.774086+00:00"
   },
   "schema_version": "1.0.0",
   "scope": "daily_window",
   "season": 2026,
   "season_type": "mixed",
   "slate_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/index.html",
-  "snapshot_id": "6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218",
-  "source_snapshot_digest": "37a3c701e9afd9dfceb4d57a47bce39a40ad5e84697a97dfe97c8c68bc06356c",
+  "snapshot_id": "ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce",
+  "source_snapshot_digest": "d07ad06d55f8a5241dd523968ff3070fd2f1a40257a161554ffc081346b84b35",
   "sources": [
     {
       "family": "games",
-      "observed_at": "2026-11-29T08:17:13.724164+00:00",
-      "sha256": "9b4247e0468c8ba216a51f7ee263f5bfc288c57e83e09a722d49960879426cb9",
+      "observed_at": "2026-11-30T08:13:34.774086+00:00",
+      "sha256": "c1b2f603a9549d324cbab969020a4726c4bba45318d7dc421e800f3bf654ee19",
       "url": "https://api.collegefootballdata.com/games"
     },
     {
       "family": "teams",
-      "observed_at": "2026-11-29T08:17:14.336568+00:00",
+      "observed_at": "2026-11-30T08:13:35.361820+00:00",
       "sha256": "3d81870ba2c5b55ba527248c4306faaa151ddf01aa739960f27b42be45b4aabb",
       "url": "https://api.collegefootballdata.com/teams"
     },
     {
       "family": "advanced_games",
-      "observed_at": "2026-11-29T08:17:23.544544+00:00",
-      "sha256": "73a6fb5f9c29037e5901c3532f16a82a2eb4e290fee399684a2c90f7a82d3876",
+      "observed_at": "2026-11-30T08:13:44.340831+00:00",
+      "sha256": "b25960644a2d1f7099d80f81925c64192be0e780d48575f0978ba70e3753ea01",
       "url": "https://api.collegefootballdata.com/stats/game/advanced"
     }
   ],
-  "spread_difference_home": null,
+  "spread_difference_home": -11.706060805969933,
   "stable_json_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/games/401869536.json",
   "status": "scheduled",
-  "status_observed_at": "2026-11-29T08:17:13.724164+00:00",
-  "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869536.html",
+  "status_observed_at": "2026-11-30T08:13:34.774086+00:00",
+  "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.html",
   "venue": {
     "id": "3727",
     "location": null,
@@ -1042,7 +1064,7 @@
     "reason": "No sourced timestamped forecast in this capture; research current venue forecast on demand",
     "value": null
   },
-  "web_manifest_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/manifest.json",
-  "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869536.json",
+  "web_manifest_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/manifest.json",
+  "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.json",
   "week": 14
 }

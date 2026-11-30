@@ -1,43 +1,48 @@
 {
   "atomicity": "All files deploy in one Pages commit. Read this manifest once; follow immutable resource URLs and verify hashes/snapshot IDs. Mutable aliases may be CDN-cached.",
-  "central_date": "2026-11-29",
+  "central_date": "2026-11-30",
   "contract_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/contract.html",
   "coverage": {
-    "complete_matchup_statistics": 5,
-    "games": 5,
-    "market_spreads": 4,
-    "model_forecasts": 5
+    "complete_matchup_statistics": 10,
+    "games": 10,
+    "market_spreads": 10,
+    "model_forecasts": 9
   },
   "cutoffs": {
-    "advanced_statistics": "2026-11-29T08:17:23.544544+00:00",
-    "market_snapshot": "2026-11-29T08:17:30.258915+00:00",
+    "advanced_statistics": "2026-11-30T08:13:44.340831+00:00",
+    "market_snapshot": "2026-11-30T08:13:53.715252+00:00",
     "meaning": "Receipt upper bounds and prediction information cutoff, not claims of provider publication time.",
-    "prediction_information": "2026-11-29T08:17:34.602523Z",
-    "ratings": "2026-11-29T08:17:13.724164+00:00",
-    "results": "2026-11-29T08:17:13.724164+00:00"
+    "prediction_information": "2026-11-30T08:13:58.168791Z",
+    "ratings": "2026-11-30T08:13:34.774086+00:00",
+    "results": "2026-11-30T08:13:34.774086+00:00"
   },
   "delivery_mode": "briefing",
-  "generated_at": "2026-11-29T08:17:34.602523Z",
+  "generated_at": "2026-11-30T08:13:58.168791Z",
   "kind": "manifest",
   "latest_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/latest.json",
   "markdown": {
-    "central_date": "2026-11-29",
-    "published_at": "2026-11-29T08:17:38.184308+00:00",
+    "central_date": "2026-11-30",
+    "published_at": "2026-11-30T08:14:01.791441+00:00",
     "scope": "daily_window",
     "season": 2026,
     "season_type": "mixed",
     "sha256": {
-      "games/401858318.md": "717a3c4fd50d819e710ac154b33d24e9656bd12ec6138003e927bebfc156a566",
-      "games/401869533.md": "d9ec743b9a8b1d3629afe6b23b479368083433a606b90d62da3efe39663af4f8",
-      "games/401869535.md": "af78aac1f180631d2bdbe3be09382e176b8da96aac22730c1eeef5698905b272",
-      "games/401869536.md": "2f09c39b0592371fc6ca3f0455a4ed95335f0ca3861b500b8f24889b818b2467",
-      "games/401869542.md": "7a117993d0074ad5819491063b6ff392a3b6fed2189f6a882a331f259c33659e",
-      "index.md": "2aa4ca0f0c2e2c66881482e245ca8fc3c2741749b5462b969aebb2e052bb4188",
-      "latest.md": "6b6120abcc55c1c00b5a544a5357a7c72d071c75266c2b7ae553a28f9fa119a6"
+      "games/401858318.md": "dfb5c577c011e6751beb3bb96e04350eab317d5e2e2fb34e2d5b7b3fabfa69a3",
+      "games/401869532.md": "c3a5dd0a5b9a0ecda87f0046e577c70860579ef5f1bea66239708c935768a3a7",
+      "games/401869533.md": "1cc472bf3828f6dec09fb53f8d43a3955815aea14f30340784ce75cc084a3a79",
+      "games/401869534.md": "9ef532bc3b5057f7f70e00c62d237049c4b8a8a7504a57c72405fc8a90d15bf1",
+      "games/401869535.md": "6ed48d940a0e32461c95f52e5be6fbc7a1ec968531c139d2575f5e624b3d7e34",
+      "games/401869536.md": "6230cbe9b7527a100312220dd2889b6e9eed210fc11bd5071ca3630914c4fa5a",
+      "games/401869542.md": "3fd3a8ba529f41c73e846a529b625180c1a0db4ef211d96a0572ca5d1066ac30",
+      "games/401869545.md": "ecad264d8ceaead5d091c526b3335ca1a93e5de2505211034f847ee5b824c495",
+      "games/401869546.md": "591676771a37748efe706a209830aad68f9310f8d0e56440c97481f5830c85f1",
+      "games/401874049.md": "2d188231c20b8432b366c9846023649c85ff9ac8dbdcd01a93bb63e924d1935b",
+      "index.md": "249ed668e2f18280c378f0c4ef2f5bed83a20abce80ac583a2d4eb826e83073c",
+      "latest.md": "8897d9bf0efeed8534303e5d129bc6a6605d59069dcda55453227758f5a340bc"
     },
-    "snapshot_id": "6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218",
-    "valid_from_central": "2026-11-29",
-    "valid_through_central": "2026-11-29",
+    "snapshot_id": "ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce",
+    "valid_from_central": "2026-11-30",
+    "valid_through_central": "2026-11-30",
     "week": 14
   },
   "model": {
@@ -51,40 +56,65 @@
   "resources": {
     "games": {
       "401858318": {
-        "sha256": "f8502a582c12576a48ac644f7e1031313fc06b40685c1e051d07cc37e8c9897c",
-        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401858318.json",
-        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401858318.json"
+        "sha256": "656466892cb8c689c1a0b951e138fad3b9f6010121803604cdcdef15e786703b",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401858318.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401858318.json"
+      },
+      "401869532": {
+        "sha256": "a19a3d2680932e9c7a089e900830f9fee9c2d2bc96673e4c664f973cb65823d4",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869532.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869532.json"
       },
       "401869533": {
-        "sha256": "24bfdb77eea06690c1c5310cffe7ddf8c848393df68b16d06dcdef0cf56356ec",
-        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869533.json",
-        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869533.json"
+        "sha256": "150221fe86a4b5ba6f6f4cb4303d27dbf678edc5d9912ef83e2a2ccda7d77953",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869533.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869533.json"
+      },
+      "401869534": {
+        "sha256": "f92e15c10a90f73a98275d680e3edecfde2ea4df06a57c5c7a5e5236c9af1a2c",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869534.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869534.json"
       },
       "401869535": {
-        "sha256": "876f0c6fd5c3b3cdc0f82b3eb658bbc8bd67472040418fd7bf404d03b397bc15",
-        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869535.json",
-        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869535.json"
+        "sha256": "4436c4db0339ea0220eeaf8b053ff9a89c4862ced8d2b09a0d136428863c6ae8",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869535.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869535.json"
       },
       "401869536": {
-        "sha256": "7d7b7fd6bcd467d603440d6ef7667ba5442335191cd02b76c0b1d676b743cb5a",
-        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869536.json",
-        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869536.json"
+        "sha256": "898ce4358ecbcd290ff36698c55cc2d5f58a38b34d5d5cb0b079240fa8e98d6b",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869536.json"
       },
       "401869542": {
-        "sha256": "ff06a544949214e6f2a4cced86cb89bfc190fb35ff591c07bd46f4bbec55c679",
-        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869542.json",
-        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/games/401869542.json"
+        "sha256": "025ad0ad1efcd452a693e86c3e378df73150ef207f35747cbc1fabb1277028be",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869542.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869542.json"
+      },
+      "401869545": {
+        "sha256": "2a3a35e6b38232f5f04ead137307010763e06782ca903e9417d0aae7b5c3762f",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869545.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869545.json"
+      },
+      "401869546": {
+        "sha256": "12e514b90444c50f2df3729cc022d212e648ec650c3eed38c86cf838cd91fc91",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869546.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401869546.json"
+      },
+      "401874049": {
+        "sha256": "b15ea53ba2f08fd82c0e99b4da9582cf0794b44b8b64e75ba3dbef7c24ee5d32",
+        "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401874049.json",
+        "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/games/401874049.json"
       }
     },
     "slate": {
-      "sha256": "91c4832c01d4144366f384dce08af5ab1e1a58b7a78655944a222a79596fa72b",
-      "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/slate.html",
-      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/slate.html"
+      "sha256": "2fe3828ea40fbee014c51526c8a833de69c5dd7394b64d1e80ccfa97a48c4200",
+      "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/slate.html",
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/slate.html"
     },
     "weekly": {
-      "sha256": "f58ba2ed5ce4ad3db082447d4087b6beee234e34fa7b60d84d9e61e4a10cc966",
-      "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/latest.json",
-      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-29/6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218/latest.json"
+      "sha256": "ab57bafbe3c31577cade8862d39d62414e5193e19ecd40070e82efc14e091c82",
+      "url": "https://jptx817.github.io/sports_fun_preview/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/latest.json",
+      "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/snapshots/2026-DAILY-2026-11-30/ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce/latest.json"
     }
   },
   "schema_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/schema.json",
@@ -92,8 +122,8 @@
   "scope": "daily_window",
   "season": 2026,
   "season_type": "mixed",
-  "snapshot_id": "6a1cff21b8a872906fedf7db7b0e5a45d77be2e2b8e8691bc01690c6376ed218",
-  "source_snapshot_digest": "37a3c701e9afd9dfceb4d57a47bce39a40ad5e84697a97dfe97c8c68bc06356c",
+  "snapshot_id": "ee9d5f7ba25c812489045271d49fc151eeab3146b4ae15cf6dc6cf8554d84cce",
+  "source_snapshot_digest": "d07ad06d55f8a5241dd523968ff3070fd2f1a40257a161554ffc081346b84b35",
   "text_url": "https://jptx817.github.io/sports_fun_preview/cfb/data/index.html",
   "web_retrieval_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cfb/data/manifest.json",
   "week": 14
