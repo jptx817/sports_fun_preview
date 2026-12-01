@@ -1,6 +1,6 @@
 # CFB forecast performance
 
-Generated: 2026-11-30T08:14:01.975719+00:00
+Generated: 2026-12-01T08:20:28.785204+00:00
 Original forecasts and actual results; registered parameters unchanged.
 
 ## New registered-window forecasts since the November 20 checkpoint
