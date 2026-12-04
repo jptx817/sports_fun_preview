@@ -1,30 +1,30 @@
-# CBB daily intelligence — 2026-12-03
+# CBB daily intelligence — 2026-12-04
 
 [Today’s analytical briefing with DraftKings comparisons](briefing.html). This source feed omits market data; the linked analytical website display uses separately permitted inputs.
 
-Data as of **2026-12-03T12:33:17.131000Z**; built 2026-12-03T13:03:38.222041Z. Research observations; no betting recommendations.
-Latest successful source retrieval in this edition: 2026-12-03T12:33:17.131000Z. Recheck Central date, tipoffs and source ages when reading.
+Data as of **2026-12-04T12:33:54.045000Z**; built 2026-12-04T13:04:16.221196Z. Research observations; no betting recommendations.
+Latest successful source retrieval in this edition: 2026-12-04T12:33:54.045000Z. Recheck Central date, tipoffs and source ages when reading.
 
 ## A. Slate overview
 
-24 imported games; 24 with projections; 0 with three eligible sources; 0 with valid DraftKings observations; 24 pregame at build.
-Coverage: barttorvik: 0 (missing); dratings: 0 (missing); haslametrics: 24 (fresh); draftkings: 0 (missing).
+18 imported games; 18 with projections; 0 with three eligible sources; 0 with valid DraftKings observations; 18 pregame at build.
+Coverage: barttorvik: 0 (missing); dratings: 0 (missing); haslametrics: 18 (fresh); draftkings: 0 (missing).
 Schedule uses the permitted Haslametrics fallback; official NCAA coverage, non-D1 opponents and ambiguous tipoff dates remain unverified. Full schedule and all comparisons: data/intelligence/board.json.
 
 ## B. Source comparison
 
-- **Cal Poly at Cal State Northridge** (2026-12-03T21:00:00-06:00; cbb-2027-2026-12-03-cal-poly-at-cal-state-northridge): [haslametrics](https://www.haslametrics.com/): home spread -6.51, total +173.59, basis end_of_regulation, observed 2026-12-03T12:33:17.131000Z, data through 2026-12-02, fresh.
-  spread: Available-source median (not consensus) -6.51; eligible sources 1; range not comparable; difference vs current market unavailable.
-  total: Available-source median (not consensus) +173.59; eligible sources 1; range not comparable; difference vs current market unavailable.
-- **Sacramento State at Cal State Fullerton** (2026-12-03T21:00:00-06:00; cbb-2027-2026-12-03-sacramento-state-at-cal-state-fullerton): [haslametrics](https://www.haslametrics.com/): home spread -9.82, total +168.20, basis end_of_regulation, observed 2026-12-03T12:33:17.131000Z, data through 2026-12-02, fresh.
-  spread: Available-source median (not consensus) -9.82; eligible sources 1; range not comparable; difference vs current market unavailable.
-  total: Available-source median (not consensus) +168.20; eligible sources 1; range not comparable; difference vs current market unavailable.
-- **Princeton at Vermont** (2026-12-03T17:00:00-06:00; cbb-2027-2026-12-03-princeton-at-vermont): [haslametrics](https://www.haslametrics.com/): home spread +3.55, total +141.59, basis end_of_regulation, observed 2026-12-03T12:33:17.131000Z, data through 2026-12-02, fresh.
-  spread: Available-source median (not consensus) +3.55; eligible sources 1; range not comparable; difference vs current market unavailable.
-  total: Available-source median (not consensus) +141.59; eligible sources 1; range not comparable; difference vs current market unavailable.
-- **UTRGV at Nicholls** (2026-12-03T19:00:00-06:00; cbb-2027-2026-12-03-utrgv-at-nicholls): [haslametrics](https://www.haslametrics.com/): home spread +2.34, total +143.10, basis end_of_regulation, observed 2026-12-03T12:33:17.131000Z, data through 2026-12-02, fresh.
-  spread: Available-source median (not consensus) +2.34; eligible sources 1; range not comparable; difference vs current market unavailable.
-  total: Available-source median (not consensus) +143.10; eligible sources 1; range not comparable; difference vs current market unavailable.
+- **Illinois at UConn** (2026-12-04T18:00:00-06:00; cbb-2027-2026-12-04-illinois-at-connecticut): [haslametrics](https://www.haslametrics.com/): home spread +6.22, total +164.28, basis end_of_regulation, observed 2026-12-04T12:33:54.045000Z, data through 2026-12-03, fresh.
+  spread: Available-source median (not consensus) +6.22; eligible sources 1; range not comparable; difference vs current market unavailable.
+  total: Available-source median (not consensus) +164.28; eligible sources 1; range not comparable; difference vs current market unavailable.
+- **Tennessee State at Grambling State** (2026-12-04T17:00:00-06:00; cbb-2027-2026-12-04-tennessee-state-at-grambling-state): [haslametrics](https://www.haslametrics.com/): home spread +8.58, total +156.90, basis end_of_regulation, observed 2026-12-04T12:33:54.045000Z, data through 2026-12-03, fresh.
+  spread: Available-source median (not consensus) +8.58; eligible sources 1; range not comparable; difference vs current market unavailable.
+  total: Available-source median (not consensus) +156.90; eligible sources 1; range not comparable; difference vs current market unavailable.
+- **Bradley at North Texas** (2026-12-04T19:00:00-06:00; cbb-2027-2026-12-04-bradley-at-north-texas): [haslametrics](https://www.haslametrics.com/): home spread -8.64, total +130.52, basis end_of_regulation, observed 2026-12-04T12:33:54.045000Z, data through 2026-12-03, fresh.
+  spread: Available-source median (not consensus) -8.64; eligible sources 1; range not comparable; difference vs current market unavailable.
+  total: Available-source median (not consensus) +130.52; eligible sources 1; range not comparable; difference vs current market unavailable.
+- **Columbia at New Haven** (2026-12-04T17:00:00-06:00; cbb-2027-2026-12-04-columbia-at-new-haven): [haslametrics](https://www.haslametrics.com/): home spread +8.95, total +131.65, basis end_of_regulation, observed 2026-12-04T12:33:54.045000Z, data through 2026-12-03, fresh.
+  spread: Available-source median (not consensus) +8.95; eligible sources 1; range not comparable; difference vs current market unavailable.
+  total: Available-source median (not consensus) +131.65; eligible sources 1; range not comparable; difference vs current market unavailable.
 
 ## C. Research Watches
 
@@ -36,8 +36,8 @@ Single-source observations, multiple-source discrepancies and one/two-source Pre
 - **Three eligible systems with both source ranges <=2 points:** unavailable with current coverage.
 - **Largest observed margin range:** unavailable with current coverage.
 - **Largest observed total range:** unavailable with current coverage.
-- **Higher scoring relative to this imported slate:** Cal Poly at Cal State Northridge; Sacramento State at Cal State Fullerton; South Dakota at North Florida.
-- **Lower scoring relative to this imported slate:** Princeton at Vermont; UTRGV at Nicholls; Western Illinois at Indiana.
+- **Higher scoring relative to this imported slate:** Illinois at UConn; Tennessee State at Grambling State; Sacred Heart at Marist.
+- **Lower scoring relative to this imported slate:** Bradley at North Texas; Columbia at New Haven; Norfolk State at Florida A&M.
 - **Threshold-crossing projection/market discrepancy:** unavailable with current coverage.
 - Numerical differences identify research questions; cause unknown without actual personnel/methodology evidence. Efficiency/tempo contrasts are unavailable unless captured in team resources.
 
@@ -45,7 +45,7 @@ Single-source observations, multiple-source discrepancies and one/two-source Pre
 
 - barttorvik: missing; observed unavailable; retrieved unavailable; data through unknown; provider update unknown.
 - dratings: missing; observed unavailable; retrieved unavailable; data through unknown; provider update unknown.
-- haslametrics: fresh; observed 2026-12-03T12:33:17.131000Z; retrieved 2026-12-03T12:33:17.131000Z; data through 2026-12-02; provider update unknown.
+- haslametrics: fresh; observed 2026-12-04T12:33:54.045000Z; retrieved 2026-12-04T12:33:54.045000Z; data through 2026-12-03; provider update unknown.
 - draftkings: missing; observed unavailable; retrieved unavailable; data through unknown; provider update unknown.
 - Input captures missing: none reported separately; see source coverage.
 - Input captures stale: none reported separately; see source coverage.
@@ -70,37 +70,37 @@ Errors are projected minus actual; positive spread bias favors nominal home, pos
 
 ### Yesterday
 
-2026-12-02 through 2026-12-02 Central: 0/0 archived games have verified finals. Coverage is archived forecasts, not all NCAA games.
+2026-12-03 through 2026-12-03 Central: 22/24 archived games have verified finals. Coverage is archived forecasts, not all NCAA games.
 
-haslametrics: 0 forecast observations; primary spread MAE unavailable, bias unavailable, n=0, excluded=0; primary total MAE unavailable, bias unavailable, n=0, excluded=0; winners 0/0. Full-game diagnostic spread MAE unavailable, bias unavailable, n=0; total MAE unavailable, bias unavailable, n=0.
+haslametrics: 24 forecast observations; primary spread MAE unavailable, bias unavailable, n=0, excluded=24; primary total MAE unavailable, bias unavailable, n=0, excluded=24; winners 0/0. Full-game diagnostic spread MAE 9.42, bias 1.04, n=22; total MAE 9.98, bias -1.93, n=22.
 
-haslametrics: ATS 0-0-0 W-L-P; eligible n=0, excluded=0, priced n=0, unpriced settled=0; over/under 0-0-0 W-L-P; eligible n=0, excluded=0, priced n=0, unpriced settled=0.
+haslametrics: ATS 4-9-0 W-L-P; eligible n=13, excluded=11, priced n=13, unpriced settled=0; over/under 6-7-0 W-L-P; eligible n=13, excluded=11, priced n=13, unpriced settled=0.
 
-haslametrics exclusions (metric observations, can overlap): none.
+haslametrics exclusions (metric observations, can overlap): regulation_scores_unavailable=22; result_missing=2; spread: draftkings_line_missing=11; total: draftkings_line_missing=11.
 
 Consensus, T-Rank, DRatings and subjective performance are withheld under existing disclosure restrictions; no private counts or derivatives are included.
 
 ### Rolling seven days
 
-2026-11-26 through 2026-12-02 Central: 130/177 archived games have verified finals. Coverage is archived forecasts, not all NCAA games.
+2026-11-27 through 2026-12-03 Central: 140/180 archived games have verified finals. Coverage is archived forecasts, not all NCAA games.
 
-haslametrics: 177 forecast observations; primary spread MAE unavailable, bias unavailable, n=0, excluded=177; primary total MAE unavailable, bias unavailable, n=0, excluded=177; winners 0/0. Full-game diagnostic spread MAE 9.26, bias 0.39, n=130; total MAE 14.98, bias 1.81, n=130.
+haslametrics: 180 forecast observations; primary spread MAE unavailable, bias unavailable, n=0, excluded=180; primary total MAE unavailable, bias unavailable, n=0, excluded=180; winners 0/0. Full-game diagnostic spread MAE 9.44, bias 1.06, n=140; total MAE 14.56, bias 1.60, n=140.
 
-haslametrics: ATS 40-32-0 W-L-P; eligible n=72, excluded=105, priced n=72, unpriced settled=0; over/under 36-36-0 W-L-P; eligible n=72, excluded=105, priced n=72, unpriced settled=0.
+haslametrics: ATS 43-38-0 W-L-P; eligible n=81, excluded=99, priced n=81, unpriced settled=0; over/under 38-43-0 W-L-P; eligible n=81, excluded=99, priced n=81, unpriced settled=0.
 
-haslametrics exclusions (metric observations, can overlap): regulation_scores_unavailable=130; result_missing=47; spread: draftkings_line_missing=78; spread: result_missing=27; total: draftkings_line_missing=78; total: result_missing=27.
+haslametrics exclusions (metric observations, can overlap): regulation_scores_unavailable=140; result_missing=40; spread: draftkings_line_missing=77; spread: result_missing=22; total: draftkings_line_missing=77; total: result_missing=22.
 
 Consensus, T-Rank, DRatings and subjective performance are withheld under existing disclosure restrictions; no private counts or derivatives are included.
 
 ### Season to date (2026-27)
 
-2026-07-01 through 2026-12-02 Central: 362/409 archived games have verified finals. Coverage is archived forecasts, not all NCAA games.
+2026-07-01 through 2026-12-03 Central: 389/433 archived games have verified finals. Coverage is archived forecasts, not all NCAA games.
 
-haslametrics: 409 forecast observations; primary spread MAE unavailable, bias unavailable, n=0, excluded=409; primary total MAE unavailable, bias unavailable, n=0, excluded=409; winners 0/0. Full-game diagnostic spread MAE 10.16, bias -0.59, n=362; total MAE 14.53, bias 2.30, n=362.
+haslametrics: 433 forecast observations; primary spread MAE unavailable, bias unavailable, n=0, excluded=433; primary total MAE unavailable, bias unavailable, n=0, excluded=433; winners 0/0. Full-game diagnostic spread MAE 10.12, bias -0.42, n=389; total MAE 14.34, bias 2.01, n=389.
 
-haslametrics: ATS 98-97-0 W-L-P; eligible n=195, excluded=214, priced n=195, unpriced settled=0; over/under 107-88-0 W-L-P; eligible n=195, excluded=214, priced n=195, unpriced settled=0.
+haslametrics: ATS 103-108-0 W-L-P; eligible n=211, excluded=222, priced n=211, unpriced settled=0; over/under 114-97-0 W-L-P; eligible n=211, excluded=222, priced n=211, unpriced settled=0.
 
-haslametrics exclusions (metric observations, can overlap): regulation_scores_unavailable=362; result_missing=47; spread: draftkings_line_missing=187; spread: result_missing=27; total: draftkings_line_missing=187; total: result_missing=27.
+haslametrics exclusions (metric observations, can overlap): regulation_scores_unavailable=389; result_missing=44; spread: draftkings_line_missing=198; spread: result_missing=24; total: draftkings_line_missing=198; total: result_missing=24.
 
 Consensus, T-Rank, DRatings and subjective performance are withheld under existing disclosure restrictions; no private counts or derivatives are included.
 
