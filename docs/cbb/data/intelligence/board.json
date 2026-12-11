@@ -2,7 +2,7 @@
   "actionable": false,
   "coverage": {
     "actionable": 0,
-    "any_projection": 15,
+    "any_projection": 14,
     "both_spread_total_comparisons": 0,
     "consensus_candidates": 0,
     "consensus_watches": 0,
@@ -11,23 +11,23 @@
     "draftkings_spread_lines": 0,
     "draftkings_total_lines": 0,
     "eligible_projection_coverage_pct": 100.0,
-    "eligible_projection_games": 15,
+    "eligible_projection_games": 14,
     "eligible_three_source_coverage_pct": 0.0,
     "eligible_three_source_games": 0,
     "fresh_spread_comparisons": 0,
     "fresh_total_comparisons": 0,
-    "games": 15,
-    "haslametrics": 15,
+    "games": 14,
+    "haslametrics": 14,
     "max_fresh_independent_sources": 1,
     "missing_haslametrics": 0,
-    "missing_market_games": 15,
+    "missing_market_games": 14,
     "neutral_site_unknown": 0,
     "postponed_games": 0,
-    "pregame_games": 15,
+    "pregame_games": 14,
     "projection_sources": {
       "haslametrics": {
-        "eligible_pregame_games": 15,
-        "observations": 15
+        "eligible_pregame_games": 14,
+        "observations": 14
       }
     },
     "spread_consensus_watches": 0,
@@ -41,7 +41,7 @@
     "valid_pregame_spreads": 0,
     "valid_pregame_totals": 0
   },
-  "data_as_of": "2026-12-10T12:34:50.042000Z",
+  "data_as_of": "2026-12-11T12:32:09.330000Z",
   "data_quality": {
     "acquisition_issues": [],
     "additional_source_imports": [],
@@ -63,18 +63,18 @@
       "additional_team_and_matchup_metrics"
     ]
   },
-  "game_date": "2026-12-10",
+  "game_date": "2026-12-11",
   "games": [
     {
       "away_team": {
-        "id": "air-force",
-        "name": "Air Force"
+        "id": "army-west-point",
+        "name": "Army West Point"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 10.2,
+          "median": 14.75,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -82,7 +82,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 169.98,
+          "median": 130.75,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -95,10 +95,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-air-force-at-austin-peay",
+      "game_id": "cbb-2027-2026-12-11-army-west-point-at-columbia",
       "home_team": {
-        "id": "austin-peay",
-        "name": "Austin Peay"
+        "id": "columbia",
+        "name": "Columbia"
       },
       "market_available": false,
       "missing_sources": [
@@ -109,19 +109,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 79.89,
+          "away_score": 58.0,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 90.09,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 72.75,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -10.2,
+          "projected_home_spread": -14.75,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 169.98
+          "total": 130.75
         }
       ],
       "research": {
@@ -161,23 +161,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-air-force-at-austin-peay.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-army-west-point-at-columbia.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T19:00:00-06:00",
-      "tipoff_utc": "2026-12-11T01:00:00Z",
+      "tipoff_central": "2026-12-11T18:00:00-06:00",
+      "tipoff_utc": "2026-12-12T00:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "bryant",
-        "name": "Bryant"
+        "id": "denver",
+        "name": "Denver"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 14.06,
+          "median": -3.09,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -185,7 +185,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 138.56,
+          "median": 140.47,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -198,10 +198,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-bryant-at-fordham",
+      "game_id": "cbb-2027-2026-12-11-denver-at-utsa",
       "home_team": {
-        "id": "fordham",
-        "name": "Fordham"
+        "id": "utsa",
+        "name": "UTSA"
       },
       "market_available": false,
       "missing_sources": [
@@ -212,19 +212,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 62.25,
+          "away_score": 71.78,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 76.31,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 68.69,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -14.06,
+          "projected_home_spread": 3.09,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 138.56
+          "total": 140.47
         }
       ],
       "research": {
@@ -264,23 +264,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-bryant-at-fordham.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-denver-at-utsa.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:00:00-06:00",
-      "tipoff_utc": "2026-12-11T00:00:00Z",
+      "tipoff_central": "2026-12-11T11:00:00-06:00",
+      "tipoff_utc": "2026-12-11T17:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "cal-state-fullerton",
-        "name": "Cal State Fullerton"
+        "id": "grand-canyon",
+        "name": "Grand Canyon"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 1.18,
+          "median": 8.93,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -288,7 +288,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 168.68,
+          "median": 163.43,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -301,10 +301,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-cal-state-fullerton-at-idaho-state",
+      "game_id": "cbb-2027-2026-12-11-grand-canyon-at-memphis",
       "home_team": {
-        "id": "idaho-state",
-        "name": "Idaho State"
+        "id": "memphis",
+        "name": "Memphis"
       },
       "market_available": false,
       "missing_sources": [
@@ -315,19 +315,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 83.75,
+          "away_score": 77.25,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 84.93,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 86.18,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -1.18,
+          "projected_home_spread": -8.93,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 168.68
+          "total": 163.43
         }
       ],
       "research": {
@@ -367,114 +367,11 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-cal-state-fullerton-at-idaho-state.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-grand-canyon-at-memphis.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T20:00:00-06:00",
-      "tipoff_utc": "2026-12-11T02:00:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "iowa-state",
-        "name": "Iowa State"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": -0.75,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 127.73,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-iowa-state-at-iowa",
-      "home_team": {
-        "id": "iowa",
-        "name": "Iowa"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 64.24,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 63.49,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
-          "origin": "source_observation",
-          "projected_home_spread": 0.75,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 127.73
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-iowa-state-at-iowa.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:00:00-06:00",
-      "tipoff_utc": "2026-12-11T00:00:00Z",
+      "tipoff_central": "2026-12-11T19:00:00-06:00",
+      "tipoff_utc": "2026-12-12T01:00:00Z",
       "venue": null
     },
     {
@@ -486,7 +383,7 @@
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": -2.39,
+          "median": 12.9,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -494,7 +391,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 159.13,
+          "median": 168.6,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -507,10 +404,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-lamar-at-portland",
+      "game_id": "cbb-2027-2026-12-11-lamar-at-oregon-state",
       "home_team": {
-        "id": "portland",
-        "name": "Portland"
+        "id": "oregon-state",
+        "name": "Oregon State"
       },
       "market_available": false,
       "missing_sources": [
@@ -521,19 +418,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 80.76,
+          "away_score": 77.85,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 78.37,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 90.75,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": 2.39,
+          "projected_home_spread": -12.9,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 159.13
+          "total": 168.6
         }
       ],
       "research": {
@@ -573,23 +470,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-lamar-at-portland.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-lamar-at-oregon-state.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T15:00:00-06:00",
-      "tipoff_utc": "2026-12-10T21:00:00Z",
+      "tipoff_central": "2026-12-11T20:30:00-06:00",
+      "tipoff_utc": "2026-12-12T02:30:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "long-beach-state",
-        "name": "Long Beach State"
+        "id": "montana-state",
+        "name": "Montana State"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 11.36,
+          "median": 17.97,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -597,7 +494,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 141.5,
+          "median": 148.99,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -610,10 +507,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-long-beach-state-at-illinois-state",
+      "game_id": "cbb-2027-2026-12-11-montana-state-at-san-diego-state",
       "home_team": {
-        "id": "illinois-state",
-        "name": "Illinois State"
+        "id": "san-diego-state",
+        "name": "San Diego State"
       },
       "market_available": false,
       "missing_sources": [
@@ -624,19 +521,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 65.07,
+          "away_score": 65.51,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 76.43,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 83.48,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -11.36,
+          "projected_home_spread": -17.97,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 141.5
+          "total": 148.99
         }
       ],
       "research": {
@@ -676,23 +573,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-long-beach-state-at-illinois-state.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-montana-state-at-san-diego-state.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:00:00-06:00",
-      "tipoff_utc": "2026-12-11T00:00:00Z",
+      "tipoff_central": "2026-12-11T21:00:00-06:00",
+      "tipoff_utc": "2026-12-12T03:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "loyola-chicago",
-        "name": "Loyola Chicago"
+        "id": "north-carolina-central",
+        "name": "North Carolina Central"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": -5.11,
+          "median": 16.84,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -700,7 +597,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 140.57,
+          "median": 136.18,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -713,10 +610,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-loyola-chicago-at-howard",
+      "game_id": "cbb-2027-2026-12-11-north-carolina-central-at-drake",
       "home_team": {
-        "id": "howard",
-        "name": "Howard"
+        "id": "drake",
+        "name": "Drake"
       },
       "market_available": false,
       "missing_sources": [
@@ -727,19 +624,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 72.84,
+          "away_score": 59.67,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 67.73,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 76.51,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": 5.11,
+          "projected_home_spread": -16.84,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 140.57
+          "total": 136.18
         }
       ],
       "research": {
@@ -779,23 +676,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-loyola-chicago-at-howard.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-north-carolina-central-at-drake.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T19:00:00-06:00",
-      "tipoff_utc": "2026-12-11T01:00:00Z",
+      "tipoff_central": "2026-12-11T18:30:00-06:00",
+      "tipoff_utc": "2026-12-12T00:30:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "maryland-eastern-shore",
-        "name": "Maryland Eastern Shore"
+        "id": "northern-iowa",
+        "name": "Northern Iowa"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 31.18,
+          "median": 12.93,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -803,7 +700,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 135.02,
+          "median": 150.43,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -816,10 +713,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-maryland-eastern-shore-at-virginia-tech",
+      "game_id": "cbb-2027-2026-12-11-northern-iowa-at-uc-irvine",
       "home_team": {
-        "id": "virginia-tech",
-        "name": "Virginia Tech"
+        "id": "uc-irvine",
+        "name": "UC Irvine"
       },
       "market_available": false,
       "missing_sources": [
@@ -830,19 +727,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 51.92,
+          "away_score": 68.75,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 83.1,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 81.68,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -31.18,
+          "projected_home_spread": -12.93,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 135.02
+          "total": 150.43
         }
       ],
       "research": {
@@ -882,23 +779,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-maryland-eastern-shore-at-virginia-tech.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-northern-iowa-at-uc-irvine.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:00:00-06:00",
-      "tipoff_utc": "2026-12-11T00:00:00Z",
+      "tipoff_central": "2026-12-11T21:00:00-06:00",
+      "tipoff_utc": "2026-12-12T03:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "mount-st-mary-s",
-        "name": "Mount St. Mary's"
+        "id": "prairie-view-a-and-m",
+        "name": "Prairie View A&M"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 7.36,
+          "median": 18.84,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -906,7 +803,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 132.14,
+          "median": 141.04,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -919,10 +816,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-mount-st-mary-s-at-coppin-state",
+      "game_id": "cbb-2027-2026-12-11-prairie-view-a-and-m-at-san-diego",
       "home_team": {
-        "id": "coppin-state",
-        "name": "Coppin State"
+        "id": "san-diego",
+        "name": "San Diego"
       },
       "market_available": false,
       "missing_sources": [
@@ -933,19 +830,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 62.39,
+          "away_score": 61.1,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 69.75,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 79.94,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -7.36,
+          "projected_home_spread": -18.84,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 132.14
+          "total": 141.04
         }
       ],
       "research": {
@@ -985,23 +882,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-mount-st-mary-s-at-coppin-state.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-prairie-view-a-and-m-at-san-diego.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:00:00-06:00",
-      "tipoff_utc": "2026-12-11T00:00:00Z",
+      "tipoff_central": "2026-12-11T20:30:00-06:00",
+      "tipoff_utc": "2026-12-12T02:30:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "nicholls",
-        "name": "Nicholls"
+        "id": "south-carolina-state",
+        "name": "South Carolina State"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 14.05,
+          "median": 9.45,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1009,7 +906,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 141.39,
+          "median": 140.63,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1022,10 +919,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-nicholls-at-rice",
+      "game_id": "cbb-2027-2026-12-11-south-carolina-state-at-northern-kentucky",
       "home_team": {
-        "id": "rice",
-        "name": "Rice"
+        "id": "northern-kentucky",
+        "name": "Northern Kentucky"
       },
       "market_available": false,
       "missing_sources": [
@@ -1036,19 +933,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 63.67,
+          "away_score": 65.59,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 77.72,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 75.04,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -14.05,
+          "projected_home_spread": -9.45,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 141.39
+          "total": 140.63
         }
       ],
       "research": {
@@ -1088,23 +985,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-nicholls-at-rice.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-south-carolina-state-at-northern-kentucky.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T19:00:00-06:00",
-      "tipoff_utc": "2026-12-11T01:00:00Z",
+      "tipoff_central": "2026-12-11T18:00:00-06:00",
+      "tipoff_utc": "2026-12-12T00:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "southeastern-louisiana",
-        "name": "Southeastern Louisiana"
+        "id": "tennessee",
+        "name": "Tennessee"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 21.38,
+          "median": -4.02,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1112,7 +1009,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 146.36,
+          "median": 126.48,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1125,10 +1022,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-southeastern-louisiana-at-california",
+      "game_id": "cbb-2027-2026-12-11-tennessee-at-purdue",
       "home_team": {
-        "id": "california",
-        "name": "California"
+        "id": "purdue",
+        "name": "Purdue"
       },
       "market_available": false,
       "missing_sources": [
@@ -1139,19 +1036,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 62.49,
+          "away_score": 65.25,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 83.87,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 61.23,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -21.38,
+          "projected_home_spread": 4.02,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 146.36
+          "total": 126.48
         }
       ],
       "research": {
@@ -1191,23 +1088,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-southeastern-louisiana-at-california.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-tennessee-at-purdue.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T21:00:00-06:00",
-      "tipoff_utc": "2026-12-11T03:00:00Z",
+      "tipoff_central": "2026-12-11T19:00:00-06:00",
+      "tipoff_utc": "2026-12-12T01:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "southern-miss",
-        "name": "Southern Miss"
+        "id": "tennessee-state",
+        "name": "Tennessee State"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 13.01,
+          "median": -13.85,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1215,7 +1112,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 159.45,
+          "median": 144.35,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1228,10 +1125,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-southern-miss-at-mcneese",
+      "game_id": "cbb-2027-2026-12-11-tennessee-state-at-western-illinois",
       "home_team": {
-        "id": "mcneese",
-        "name": "McNeese"
+        "id": "western-illinois",
+        "name": "Western Illinois"
       },
       "market_available": false,
       "missing_sources": [
@@ -1242,19 +1139,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 73.22,
+          "away_score": 79.1,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 86.23,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 65.25,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -13.01,
+          "projected_home_spread": 13.85,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 159.45
+          "total": 144.35
         }
       ],
       "research": {
@@ -1294,23 +1191,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-southern-miss-at-mcneese.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-tennessee-state-at-western-illinois.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:30:00-06:00",
-      "tipoff_utc": "2026-12-11T00:30:00Z",
+      "tipoff_central": "2026-12-11T18:00:00-06:00",
+      "tipoff_utc": "2026-12-12T00:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "unc-asheville",
-        "name": "UNC Asheville"
+        "id": "unc-greensboro",
+        "name": "UNC Greensboro"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 11.92,
+          "median": 23.65,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1318,7 +1215,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 151.18,
+          "median": 155.13,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1331,10 +1228,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-unc-asheville-at-st-thomas-mn",
+      "game_id": "cbb-2027-2026-12-11-unc-greensboro-at-nc-state",
       "home_team": {
-        "id": "st-thomas-mn",
-        "name": "St. Thomas (MN)"
+        "id": "nc-state",
+        "name": "NC State"
       },
       "market_available": false,
       "missing_sources": [
@@ -1345,19 +1242,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 69.63,
+          "away_score": 65.74,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 81.55,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 89.39,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -11.92,
+          "projected_home_spread": -23.65,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 151.18
+          "total": 155.13
         }
       ],
       "research": {
@@ -1397,23 +1294,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-unc-asheville-at-st-thomas-mn.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-unc-greensboro-at-nc-state.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T19:00:00-06:00",
-      "tipoff_utc": "2026-12-11T01:00:00Z",
+      "tipoff_central": "2026-12-11T18:00:00-06:00",
+      "tipoff_utc": "2026-12-12T00:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "vermont",
-        "name": "Vermont"
+        "id": "wichita-state",
+        "name": "Wichita State"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 7.05,
+          "median": -16.16,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1421,7 +1318,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 129.19,
+          "median": 149.9,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1434,33 +1331,33 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-vermont-at-merrimack",
+      "game_id": "cbb-2027-2026-12-11-wichita-state-at-kansas-state",
       "home_team": {
-        "id": "merrimack",
-        "name": "Merrimack"
+        "id": "kansas-state",
+        "name": "Kansas State"
       },
       "market_available": false,
       "missing_sources": [
         "barttorvik",
         "dratings"
       ],
-      "neutral_site": false,
+      "neutral_site": true,
       "pregame": true,
       "projections": [
         {
-          "away_score": 61.07,
+          "away_score": 83.03,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 68.12,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 66.87,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -7.05,
+          "projected_home_spread": 16.16,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 129.19
+          "total": 149.9
         }
       ],
       "research": {
@@ -1500,23 +1397,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-vermont-at-merrimack.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-wichita-state-at-kansas-state.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:00:00-06:00",
-      "tipoff_utc": "2026-12-11T00:00:00Z",
+      "tipoff_central": "2026-12-11T19:30:00-06:00",
+      "tipoff_utc": "2026-12-12T01:30:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "william-mary",
-        "name": "William & Mary"
+        "id": "wyoming",
+        "name": "Wyoming"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 3.78,
+          "median": -4.48,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1524,7 +1421,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 156.08,
+          "median": 145.56,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1537,10 +1434,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-10-william-mary-at-delaware",
+      "game_id": "cbb-2027-2026-12-11-wyoming-at-colorado-state",
       "home_team": {
-        "id": "delaware",
-        "name": "Delaware"
+        "id": "colorado-state",
+        "name": "Colorado State"
       },
       "market_available": false,
       "missing_sources": [
@@ -1551,19 +1448,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 76.15,
+          "away_score": 75.02,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 79.93,
-          "observed_at": "2026-12-10T12:34:50.042000Z",
+          "home_score": 70.54,
+          "observed_at": "2026-12-11T12:32:09.330000Z",
           "origin": "source_observation",
-          "projected_home_spread": -3.78,
+          "projected_home_spread": 4.48,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-10T12:34:50.042000Z",
-          "source_as_of_date": "2026-12-08",
+          "retrieved_at": "2026-12-11T12:32:09.330000Z",
+          "source_as_of_date": "2026-12-09",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 156.08
+          "total": 145.56
         }
       ],
       "research": {
@@ -1603,15 +1500,15 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-10-william-mary-at-delaware.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-11-wyoming-at-colorado-state.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-10T18:00:00-06:00",
-      "tipoff_utc": "2026-12-11T00:00:00Z",
+      "tipoff_central": "2026-12-11T19:00:00-06:00",
+      "tipoff_utc": "2026-12-12T01:00:00Z",
       "venue": null
     }
   ],
-  "generated_at": "2026-12-10T13:05:15.756200Z",
+  "generated_at": "2026-12-11T13:02:35.528552Z",
   "history": {
     "github_path": "docs/cbb/data/intelligence/history/index.json",
     "github_raw_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cbb/data/intelligence/history/index.json",
@@ -1621,12 +1518,12 @@
     "url": "https://jptx817.github.io/sports_fun_preview/cbb/data/intelligence/history/index.json"
   },
   "immutable_edition": {
-    "github_path": "docs/cbb/data/intelligence/history/editions/38ac14b87ea3246d523a388e3812b44fc2829d3812e455d58ded2c1138ded8e2.json",
-    "github_raw_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cbb/data/intelligence/history/editions/38ac14b87ea3246d523a388e3812b44fc2829d3812e455d58ded2c1138ded8e2.json",
+    "github_path": "docs/cbb/data/intelligence/history/editions/48b94f07771a29ec5c8b39005678c6bd60899cd08d0d65709a844bb182e9400b.json",
+    "github_raw_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cbb/data/intelligence/history/editions/48b94f07771a29ec5c8b39005678c6bd60899cd08d0d65709a844bb182e9400b.json",
     "github_ref": "main",
     "github_repository": "jptx817/sports_fun_preview",
-    "path": "data/intelligence/history/editions/38ac14b87ea3246d523a388e3812b44fc2829d3812e455d58ded2c1138ded8e2.json",
-    "url": "https://jptx817.github.io/sports_fun_preview/cbb/data/intelligence/history/editions/38ac14b87ea3246d523a388e3812b44fc2829d3812e455d58ded2c1138ded8e2.json"
+    "path": "data/intelligence/history/editions/48b94f07771a29ec5c8b39005678c6bd60899cd08d0d65709a844bb182e9400b.json",
+    "url": "https://jptx817.github.io/sports_fun_preview/cbb/data/intelligence/history/editions/48b94f07771a29ec5c8b39005678c6bd60899cd08d0d65709a844bb182e9400b.json"
   },
   "interpretation_policy": "Source observations and system calculations are labeled separately. A discrepant forecast alone cannot explain why a source differs. Source-provided prose is unavailable unless linked; no invented commentary.",
   "kind": "board",
@@ -1634,18 +1531,18 @@
     "criteria": "Top five by fresh eligible source range or projected scoring level. Strong agreement: 3+ systems and both ranges <=2 points. Team rank gap >=25 places. Descriptive screens, not optimized thresholds or betting recommendations.",
     "groups": {
       "highest_projected_totals": [
-        "cbb-2027-2026-12-10-air-force-at-austin-peay",
-        "cbb-2027-2026-12-10-cal-state-fullerton-at-idaho-state",
-        "cbb-2027-2026-12-10-southern-miss-at-mcneese",
-        "cbb-2027-2026-12-10-lamar-at-portland",
-        "cbb-2027-2026-12-10-william-mary-at-delaware"
+        "cbb-2027-2026-12-11-lamar-at-oregon-state",
+        "cbb-2027-2026-12-11-grand-canyon-at-memphis",
+        "cbb-2027-2026-12-11-unc-greensboro-at-nc-state",
+        "cbb-2027-2026-12-11-northern-iowa-at-uc-irvine",
+        "cbb-2027-2026-12-11-wichita-state-at-kansas-state"
       ],
       "lowest_projected_totals": [
-        "cbb-2027-2026-12-10-iowa-state-at-iowa",
-        "cbb-2027-2026-12-10-vermont-at-merrimack",
-        "cbb-2027-2026-12-10-mount-st-mary-s-at-coppin-state",
-        "cbb-2027-2026-12-10-maryland-eastern-shore-at-virginia-tech",
-        "cbb-2027-2026-12-10-bryant-at-fordham"
+        "cbb-2027-2026-12-11-tennessee-at-purdue",
+        "cbb-2027-2026-12-11-army-west-point-at-columbia",
+        "cbb-2027-2026-12-11-north-carolina-central-at-drake",
+        "cbb-2027-2026-12-11-denver-at-utsa",
+        "cbb-2027-2026-12-11-south-carolina-state-at-northern-kentucky"
       ],
       "market_differences": [],
       "spread_disagreement": [],
@@ -1692,13 +1589,13 @@
       "state": "missing"
     },
     "haslametrics": {
-      "latest_retrieved_at": "2026-12-10T12:34:50.042000Z",
-      "newest_observed_at": "2026-12-10T12:34:50.042000Z",
-      "observations": 15,
-      "oldest_observed_at": "2026-12-10T12:34:50.042000Z",
+      "latest_retrieved_at": "2026-12-11T12:32:09.330000Z",
+      "newest_observed_at": "2026-12-11T12:32:09.330000Z",
+      "observations": 14,
+      "oldest_observed_at": "2026-12-11T12:32:09.330000Z",
       "provider_update_known": false,
       "source_as_of_dates": [
-        "2026-12-08"
+        "2026-12-09"
       ],
       "state": "fresh"
     }
