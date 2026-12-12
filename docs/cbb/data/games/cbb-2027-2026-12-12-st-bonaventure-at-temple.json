@@ -1,0 +1,354 @@
+{
+  "away_team": {
+    "id": "st-bonaventure",
+    "name": "St. Bonaventure",
+    "source_ids": {
+      "haslametrics": "381"
+    }
+  },
+  "comparisons": {
+    "spread": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "available_source_count": 1,
+      "basis_note": "Provider score basis retained; DraftKings is full game including overtime.",
+      "classification": "INCOMPLETE_MARKET",
+      "difference": null,
+      "market_complete": false,
+      "median": -5.97,
+      "missing_providers": [
+        "barttorvik",
+        "dratings"
+      ],
+      "preferred": null,
+      "providers": [
+        "haslametrics"
+      ],
+      "range": [
+        -5.97,
+        -5.97
+      ],
+      "range_points": 0.0,
+      "source_count": 1,
+      "threshold_met": false
+    },
+    "total": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "available_source_count": 1,
+      "basis_note": "Provider score basis retained; DraftKings is full game including overtime.",
+      "classification": "INCOMPLETE_MARKET",
+      "difference": null,
+      "market_complete": false,
+      "median": 146.43,
+      "missing_providers": [
+        "barttorvik",
+        "dratings"
+      ],
+      "preferred": null,
+      "providers": [
+        "haslametrics"
+      ],
+      "range": [
+        146.43,
+        146.43
+      ],
+      "range_points": 0.0,
+      "source_count": 1,
+      "threshold_met": false
+    }
+  },
+  "data_issues": [
+    "draftkings_line_missing",
+    "draftkings_market_missing"
+  ],
+  "decision": "REVIEW_ONLY",
+  "detail_url": "https://jptx817.github.io/sports_fun_preview/cbb/data/games/cbb-2027-2026-12-12-st-bonaventure-at-temple.json",
+  "draftkings": null,
+  "final": null,
+  "game_date": "2026-12-12",
+  "game_id": "cbb-2027-2026-12-12-st-bonaventure-at-temple",
+  "generated_at": "2026-12-12T13:05:00.790422Z",
+  "home_designation_basis": "provider_nominal_on_neutral_court",
+  "home_team": {
+    "id": "temple",
+    "name": "Temple",
+    "source_ids": {
+      "haslametrics": "459"
+    }
+  },
+  "imported_at": "2026-12-12T12:49:31.410838Z",
+  "last_verified_refresh": {
+    "comparison": null,
+    "draftkings": null,
+    "haslametrics": "2026-12-12T12:34:26.695000Z",
+    "schedule": "2026-12-12T12:34:26.695000Z"
+  },
+  "market_timeline": {
+    "observations": 0,
+    "verified_closing": null,
+    "verified_opening": null
+  },
+  "neutral_site": true,
+  "observed_at": "2026-12-12T12:34:26.695000Z",
+  "pregame": true,
+  "pregame_snapshot_id": null,
+  "projections": [
+    {
+      "away_score": 76.2,
+      "away_source_id": "381",
+      "basis": "end_of_regulation",
+      "comparisons": {
+        "spread": {
+          "difference": null,
+          "preferred": null,
+          "threshold_met": false
+        },
+        "total": {
+          "difference": null,
+          "preferred": null,
+          "threshold_met": false
+        }
+      },
+      "freshness": {
+        "age_hours": 0.509,
+        "provider_update_known": false,
+        "reasons": [],
+        "state": "fresh"
+      },
+      "game_id": "cbb-2027-2026-12-12-st-bonaventure-at-temple",
+      "haslametrics_signals": {
+        "spread": false,
+        "total": false
+      },
+      "home_margin": -5.97,
+      "home_score": 70.23,
+      "home_source_id": "459",
+      "imported_at": "2026-12-12T13:04:33.703584Z",
+      "observation_id": "7e3b1c9e935aed1a6142ea2da900dfff3a07419ead1c19711d263e2abb47ce00",
+      "observed_at": "2026-12-12T12:34:26.695000Z",
+      "projected_home_spread": 5.97,
+      "provider": "haslametrics",
+      "retrieved_at": "2026-12-12T12:34:26.695000Z",
+      "source_as_of_date": "2026-12-11",
+      "source_updated_at": null,
+      "source_url": "https://www.haslametrics.com/",
+      "spread_eligible": true,
+      "total": 146.43,
+      "total_eligible": true,
+      "transport": "manual_csv"
+    }
+  ],
+  "retrieved_at": "2026-12-12T12:34:26.695000Z",
+  "schema_version": "0.4.0",
+  "screening": {
+    "spread": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "associated_price": null,
+      "basis": "median_per_independent_system_vs_draftkings",
+      "classification": "PROJECTION_ONLY",
+      "consensus": {
+        "agreeing_source_count": 0,
+        "basis": "median_per_independent_system_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "majority_agreement": false,
+        "median": -5.97,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing",
+          "fewer_than_three_independent_sources"
+        ],
+        "threshold_met": false,
+        "unanimous": false
+      },
+      "difference": null,
+      "individual_projections": [
+        {
+          "difference": null,
+          "imported_at": "2026-12-12T13:04:33.703584Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2026-12-12T12:34:26.695000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-12T12:34:26.695000Z",
+          "source_as_of_date": "2026-12-11",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": -5.97
+        }
+      ],
+      "majority_agreement": false,
+      "market_freshness": {
+        "age_hours": null,
+        "reasons": [
+          "not_imported"
+        ],
+        "state": "missing"
+      },
+      "market_line": null,
+      "market_observed_at": null,
+      "market_side": null,
+      "median": -5.97,
+      "preferred": null,
+      "preliminary": {
+        "classification": "PROJECTION_ONLY",
+        "difference": null,
+        "preferred": null,
+        "threshold_met": false
+      },
+      "projected_side": "AWAY",
+      "qualifying_source_count": 0,
+      "range": [
+        -5.97,
+        -5.97
+      ],
+      "range_points": 0.0,
+      "reasons": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "research_only": true,
+      "single_source": {
+        "basis": "haslametrics_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing"
+        ],
+        "threshold_met": false
+      },
+      "source_count": 1,
+      "source_observations": [
+        {
+          "difference": null,
+          "imported_at": "2026-12-12T13:04:33.703584Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2026-12-12T12:34:26.695000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-12T12:34:26.695000Z",
+          "source_as_of_date": "2026-12-11",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": -5.97
+        }
+      ],
+      "threshold_met": false,
+      "verified_market_observation": false
+    },
+    "total": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "associated_price": null,
+      "basis": "median_per_independent_system_vs_draftkings",
+      "classification": "PROJECTION_ONLY",
+      "consensus": {
+        "agreeing_source_count": 0,
+        "basis": "median_per_independent_system_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "majority_agreement": false,
+        "median": 146.43,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing",
+          "fewer_than_three_independent_sources"
+        ],
+        "threshold_met": false,
+        "unanimous": false
+      },
+      "difference": null,
+      "individual_projections": [
+        {
+          "difference": null,
+          "imported_at": "2026-12-12T13:04:33.703584Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2026-12-12T12:34:26.695000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-12T12:34:26.695000Z",
+          "source_as_of_date": "2026-12-11",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": 146.43
+        }
+      ],
+      "majority_agreement": false,
+      "market_freshness": {
+        "age_hours": null,
+        "reasons": [
+          "not_imported"
+        ],
+        "state": "missing"
+      },
+      "market_line": null,
+      "market_observed_at": null,
+      "market_side": null,
+      "median": 146.43,
+      "preferred": null,
+      "preliminary": {
+        "classification": "PROJECTION_ONLY",
+        "difference": null,
+        "preferred": null,
+        "threshold_met": false
+      },
+      "projected_side": null,
+      "qualifying_source_count": 0,
+      "range": [
+        146.43,
+        146.43
+      ],
+      "range_points": 0.0,
+      "reasons": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "research_only": true,
+      "single_source": {
+        "basis": "haslametrics_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing"
+        ],
+        "threshold_met": false
+      },
+      "source_count": 1,
+      "source_observations": [
+        {
+          "difference": null,
+          "imported_at": "2026-12-12T13:04:33.703584Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2026-12-12T12:34:26.695000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-12T12:34:26.695000Z",
+          "source_as_of_date": "2026-12-11",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": 146.43
+        }
+      ],
+      "threshold_met": false,
+      "verified_market_observation": false
+    }
+  },
+  "season": "2026-27",
+  "source_as_of_date": null,
+  "source_game_ids": {
+    "haslametrics": "haslametrics-381-459"
+  },
+  "source_updated_at": null,
+  "source_url": "https://www.haslametrics.com/",
+  "status": "scheduled",
+  "tipoff_central": "2026-12-12T13:00:00-06:00",
+  "tipoff_utc": "2026-12-12T19:00:00Z"
+}
