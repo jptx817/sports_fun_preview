@@ -2,7 +2,7 @@
   "actionable": false,
   "coverage": {
     "actionable": 0,
-    "any_projection": 11,
+    "any_projection": 35,
     "both_spread_total_comparisons": 0,
     "consensus_candidates": 0,
     "consensus_watches": 0,
@@ -11,23 +11,23 @@
     "draftkings_spread_lines": 0,
     "draftkings_total_lines": 0,
     "eligible_projection_coverage_pct": 100.0,
-    "eligible_projection_games": 11,
+    "eligible_projection_games": 35,
     "eligible_three_source_coverage_pct": 0.0,
     "eligible_three_source_games": 0,
     "fresh_spread_comparisons": 0,
     "fresh_total_comparisons": 0,
-    "games": 11,
-    "haslametrics": 11,
+    "games": 35,
+    "haslametrics": 35,
     "max_fresh_independent_sources": 1,
     "missing_haslametrics": 0,
-    "missing_market_games": 11,
+    "missing_market_games": 35,
     "neutral_site_unknown": 0,
     "postponed_games": 0,
-    "pregame_games": 11,
+    "pregame_games": 35,
     "projection_sources": {
       "haslametrics": {
-        "eligible_pregame_games": 11,
-        "observations": 11
+        "eligible_pregame_games": 35,
+        "observations": 35
       }
     },
     "spread_consensus_watches": 0,
@@ -41,7 +41,7 @@
     "valid_pregame_spreads": 0,
     "valid_pregame_totals": 0
   },
-  "data_as_of": "2026-12-14T12:35:03.939000Z",
+  "data_as_of": "2026-12-15T12:33:27.124000Z",
   "data_quality": {
     "acquisition_issues": [],
     "additional_source_imports": [],
@@ -63,18 +63,18 @@
       "additional_team_and_matchup_metrics"
     ]
   },
-  "game_date": "2026-12-14",
+  "game_date": "2026-12-15",
   "games": [
     {
       "away_team": {
-        "id": "arizona-state",
-        "name": "Arizona State"
+        "id": "auburn",
+        "name": "Auburn"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 1.58,
+          "median": -19.86,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -82,7 +82,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 155.18,
+          "median": 142.26,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -95,731 +95,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-arizona-state-at-oregon-state",
+      "game_id": "cbb-2027-2026-12-15-auburn-at-middle-tennessee",
       "home_team": {
-        "id": "oregon-state",
-        "name": "Oregon State"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 76.8,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 78.38,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
-          "origin": "source_observation",
-          "projected_home_spread": -1.58,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 155.18
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-arizona-state-at-oregon-state.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-14T21:00:00-06:00",
-      "tipoff_utc": "2026-12-15T03:00:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "california-baptist",
-        "name": "California Baptist"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 3.82,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 144.34,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-california-baptist-at-uc-davis",
-      "home_team": {
-        "id": "uc-davis",
-        "name": "UC Davis"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 70.26,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 74.08,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
-          "origin": "source_observation",
-          "projected_home_spread": -3.82,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 144.34
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-california-baptist-at-uc-davis.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-14T20:00:00-06:00",
-      "tipoff_utc": "2026-12-15T02:00:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "charleston",
-        "name": "Charleston"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 5.08,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 150.94,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-charleston-at-belmont",
-      "home_team": {
-        "id": "belmont",
-        "name": "Belmont"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 72.93,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 78.01,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
-          "origin": "source_observation",
-          "projected_home_spread": -5.08,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 150.94
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-charleston-at-belmont.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-14T18:30:00-06:00",
-      "tipoff_utc": "2026-12-15T00:30:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "denver",
-        "name": "Denver"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 0.75,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 139.63,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-denver-at-utah-tech",
-      "home_team": {
-        "id": "utah-tech",
-        "name": "Utah Tech"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 69.44,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 70.19,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
-          "origin": "source_observation",
-          "projected_home_spread": -0.75,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 139.63
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-denver-at-utah-tech.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-14T20:00:00-06:00",
-      "tipoff_utc": "2026-12-15T02:00:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "northern-colorado",
-        "name": "Northern Colorado"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 20.96,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 133.8,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-northern-colorado-at-stanford",
-      "home_team": {
-        "id": "stanford",
-        "name": "Stanford"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 56.42,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 77.38,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
-          "origin": "source_observation",
-          "projected_home_spread": -20.96,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 133.8
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-northern-colorado-at-stanford.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-14T21:00:00-06:00",
-      "tipoff_utc": "2026-12-15T03:00:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "northwestern-state",
-        "name": "Northwestern State"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 11.35,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 127.41,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-northwestern-state-at-ut-martin",
-      "home_team": {
-        "id": "ut-martin",
-        "name": "UT Martin"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 58.03,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 69.38,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
-          "origin": "source_observation",
-          "projected_home_spread": -11.35,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 127.41
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-northwestern-state-at-ut-martin.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-14T18:00:00-06:00",
-      "tipoff_utc": "2026-12-15T00:00:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "queens",
-        "name": "Queens"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": -8.07,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 176.31,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-queens-at-sacred-heart",
-      "home_team": {
-        "id": "sacred-heart",
-        "name": "Sacred Heart"
-      },
-      "market_available": false,
-      "missing_sources": [
-        "barttorvik",
-        "dratings"
-      ],
-      "neutral_site": false,
-      "pregame": true,
-      "projections": [
-        {
-          "away_score": 92.19,
-          "basis": "end_of_regulation",
-          "freshness": "fresh",
-          "home_score": 84.12,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
-          "origin": "source_observation",
-          "projected_home_spread": 8.07,
-          "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
-          "source_updated_at": null,
-          "source_url": "https://www.haslametrics.com/",
-          "total": 176.31
-        }
-      ],
-      "research": {
-        "spread": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        },
-        "total": {
-          "actionable": false,
-          "agreeing_source_count": 0,
-          "classification": "PROJECTION_ONLY",
-          "difference": null,
-          "market_freshness": {
-            "age_hours": null,
-            "reasons": [
-              "not_imported"
-            ],
-            "state": "missing"
-          },
-          "market_observed_at": null,
-          "preferred": null,
-          "source_count": 1,
-          "verified_market_observation": false
-        }
-      },
-      "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-queens-at-sacred-heart.json"
-      },
-      "status": "scheduled",
-      "tipoff_central": "2026-12-14T10:00:00-06:00",
-      "tipoff_utc": "2026-12-14T16:00:00Z",
-      "venue": null
-    },
-    {
-      "away_team": {
-        "id": "santa-clara",
-        "name": "Santa Clara"
-      },
-      "comparison": {
-        "spread": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": -5.37,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        },
-        "total": {
-          "consensus_available": false,
-          "largest_deviation_sources": [],
-          "median": 154.27,
-          "origin": "system_calculation",
-          "range_points": 0.0,
-          "source_count": 1
-        }
-      },
-      "consensus_home_spread": null,
-      "consensus_total": null,
-      "data_issues": [
-        "draftkings_line_missing",
-        "draftkings_market_missing"
-      ],
-      "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-santa-clara-at-mcneese",
-      "home_team": {
-        "id": "mcneese",
-        "name": "McNeese"
+        "id": "middle-tennessee",
+        "name": "Middle Tennessee"
       },
       "market_available": false,
       "missing_sources": [
@@ -830,19 +109,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 79.82,
+          "away_score": 81.06,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 74.45,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
+          "home_score": 61.2,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
           "origin": "source_observation",
-          "projected_home_spread": 5.37,
+          "projected_home_spread": 19.86,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 154.27
+          "total": 142.26
         }
       ],
       "research": {
@@ -882,23 +161,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-santa-clara-at-mcneese.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-auburn-at-middle-tennessee.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-14T20:00:00-06:00",
-      "tipoff_utc": "2026-12-15T02:00:00Z",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "stetson",
-        "name": "Stetson"
+        "id": "austin-peay",
+        "name": "Austin Peay"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 31.26,
+          "median": 15.2,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -906,7 +185,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 151.54,
+          "median": 141.32,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -919,10 +198,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-stetson-at-cincinnati",
+      "game_id": "cbb-2027-2026-12-15-austin-peay-at-seattle",
       "home_team": {
-        "id": "cincinnati",
-        "name": "Cincinnati"
+        "id": "seattle",
+        "name": "Seattle"
       },
       "market_available": false,
       "missing_sources": [
@@ -933,19 +212,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 60.14,
+          "away_score": 63.06,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 91.4,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
+          "home_score": 78.26,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
           "origin": "source_observation",
-          "projected_home_spread": -31.26,
+          "projected_home_spread": -15.2,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 151.54
+          "total": 141.32
         }
       ],
       "research": {
@@ -985,23 +264,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-stetson-at-cincinnati.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-austin-peay-at-seattle.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-14T18:00:00-06:00",
-      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "tipoff_central": "2026-12-15T21:00:00-06:00",
+      "tipoff_utc": "2026-12-16T03:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "towson",
-        "name": "Towson"
+        "id": "cal-poly",
+        "name": "Cal Poly"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": -3.5,
+          "median": 17.13,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1009,7 +288,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 133.3,
+          "median": 152.23,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1022,10 +301,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-towson-at-howard",
+      "game_id": "cbb-2027-2026-12-15-cal-poly-at-colorado",
       "home_team": {
-        "id": "howard",
-        "name": "Howard"
+        "id": "colorado",
+        "name": "Colorado"
       },
       "market_available": false,
       "missing_sources": [
@@ -1036,19 +315,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 68.4,
+          "away_score": 67.55,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 64.9,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
+          "home_score": 84.68,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
           "origin": "source_observation",
-          "projected_home_spread": 3.5,
+          "projected_home_spread": -17.13,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 133.3
+          "total": 152.23
         }
       ],
       "research": {
@@ -1088,23 +367,23 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-towson-at-howard.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-cal-poly-at-colorado.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-14T18:00:00-06:00",
-      "tipoff_utc": "2026-12-15T00:00:00Z",
+      "tipoff_central": "2026-12-15T20:00:00-06:00",
+      "tipoff_utc": "2026-12-16T02:00:00Z",
       "venue": null
     },
     {
       "away_team": {
-        "id": "winthrop",
-        "name": "Winthrop"
+        "id": "campbell",
+        "name": "Campbell"
       },
       "comparison": {
         "spread": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 24.28,
+          "median": 28.17,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1112,7 +391,7 @@
         "total": {
           "consensus_available": false,
           "largest_deviation_sources": [],
-          "median": 164.54,
+          "median": 147.97,
           "origin": "system_calculation",
           "range_points": 0.0,
           "source_count": 1
@@ -1125,10 +404,10 @@
         "draftkings_market_missing"
       ],
       "draftkings": null,
-      "game_id": "cbb-2027-2026-12-14-winthrop-at-wyoming",
+      "game_id": "cbb-2027-2026-12-15-campbell-at-duke",
       "home_team": {
-        "id": "wyoming",
-        "name": "Wyoming"
+        "id": "duke",
+        "name": "Duke"
       },
       "market_available": false,
       "missing_sources": [
@@ -1139,19 +418,19 @@
       "pregame": true,
       "projections": [
         {
-          "away_score": 70.13,
+          "away_score": 59.9,
           "basis": "end_of_regulation",
           "freshness": "fresh",
-          "home_score": 94.41,
-          "observed_at": "2026-12-14T12:35:03.939000Z",
+          "home_score": 88.07,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
           "origin": "source_observation",
-          "projected_home_spread": -24.28,
+          "projected_home_spread": -28.17,
           "provider": "haslametrics",
-          "retrieved_at": "2026-12-14T12:35:03.939000Z",
-          "source_as_of_date": "2026-12-13",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
           "source_updated_at": null,
           "source_url": "https://www.haslametrics.com/",
-          "total": 164.54
+          "total": 147.97
         }
       ],
       "research": {
@@ -1191,15 +470,3208 @@
         }
       },
       "resource": {
-        "path": "data/intelligence/games/cbb-2027-2026-12-14-winthrop-at-wyoming.json"
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-campbell-at-duke.json"
       },
       "status": "scheduled",
-      "tipoff_central": "2026-12-14T19:30:00-06:00",
-      "tipoff_utc": "2026-12-15T01:30:00Z",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "central-connecticut-state",
+        "name": "Central Connecticut State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 26.74,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 137.9,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-central-connecticut-state-at-vcu",
+      "home_team": {
+        "id": "vcu",
+        "name": "VCU"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 55.58,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 82.32,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -26.74,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 137.9
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-central-connecticut-state-at-vcu.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "clemson",
+        "name": "Clemson"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 11.06,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 133.6,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-clemson-at-south-carolina",
+      "home_team": {
+        "id": "south-carolina",
+        "name": "South Carolina"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 61.27,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 72.33,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -11.06,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 133.6
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-clemson-at-south-carolina.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T20:00:00-06:00",
+      "tipoff_utc": "2026-12-16T02:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "delaware",
+        "name": "Delaware"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": -1.32,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 137.38,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-delaware-at-duquesne",
+      "home_team": {
+        "id": "duquesne",
+        "name": "Duquesne"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 69.35,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 68.03,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": 1.32,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 137.38
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-delaware-at-duquesne.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "delaware-state",
+        "name": "Delaware State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 37.61,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 137.15,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-delaware-state-at-connecticut",
+      "home_team": {
+        "id": "connecticut",
+        "name": "UConn"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 49.77,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 87.38,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -37.61,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 137.15
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-delaware-state-at-connecticut.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "drake",
+        "name": "Drake"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": -0.45,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 144.81,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-drake-at-evansville",
+      "home_team": {
+        "id": "evansville",
+        "name": "Evansville"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 72.63,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 72.18,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": 0.45,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 144.81
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-drake-at-evansville.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "drexel",
+        "name": "Drexel"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 19.77,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 137.21,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-drexel-at-pittsburgh",
+      "home_team": {
+        "id": "pittsburgh",
+        "name": "Pittsburgh"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 58.72,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 78.49,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -19.77,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 137.21
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-drexel-at-pittsburgh.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "east-texas-a-and-m",
+        "name": "East Texas A&M"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 14.66,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 141.86,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-east-texas-a-and-m-at-central-arkansas",
+      "home_team": {
+        "id": "central-arkansas",
+        "name": "Central Arkansas"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 63.6,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 78.26,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -14.66,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 141.86
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-east-texas-a-and-m-at-central-arkansas.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:30:00-06:00",
+      "tipoff_utc": "2026-12-16T00:30:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "florida-a-and-m",
+        "name": "Florida A&M"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 43.56,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 147.82,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-florida-a-and-m-at-saint-louis",
+      "home_team": {
+        "id": "saint-louis",
+        "name": "Saint Louis"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 52.13,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 95.69,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -43.56,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 147.82
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-florida-a-and-m-at-saint-louis.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "gardner-webb",
+        "name": "Gardner-Webb"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 29.56,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 151.58,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-gardner-webb-at-wake-forest",
+      "home_team": {
+        "id": "wake-forest",
+        "name": "Wake Forest"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 61.01,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 90.57,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -29.56,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 151.58
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-gardner-webb-at-wake-forest.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T20:00:00-06:00",
+      "tipoff_utc": "2026-12-16T02:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "incarnate-word",
+        "name": "Incarnate Word"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 33.09,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 127.11,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-incarnate-word-at-texas-tech",
+      "home_team": {
+        "id": "texas-tech",
+        "name": "Texas Tech"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 47.01,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 80.1,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -33.09,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 127.11
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-incarnate-word-at-texas-tech.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:30:00-06:00",
+      "tipoff_utc": "2026-12-16T00:30:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "indiana-state",
+        "name": "Indiana State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 6.61,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 135.35,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-indiana-state-at-uic",
+      "home_team": {
+        "id": "uic",
+        "name": "UIC"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 64.37,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 70.98,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -6.61,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 135.35
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-indiana-state-at-uic.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "iona",
+        "name": "Iona"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 14.08,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 128.58,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-iona-at-charlotte",
+      "home_team": {
+        "id": "charlotte",
+        "name": "Charlotte"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 57.25,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 71.33,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -14.08,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 128.58
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-iona-at-charlotte.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "jackson-state",
+        "name": "Jackson State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 21.51,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 136.65,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-jackson-state-at-tulsa",
+      "home_team": {
+        "id": "tulsa",
+        "name": "Tulsa"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 57.57,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 79.08,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -21.51,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 136.65
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-jackson-state-at-tulsa.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "mercer",
+        "name": "Mercer"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 18.11,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 157.85,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-mercer-at-new-mexico",
+      "home_team": {
+        "id": "new-mexico",
+        "name": "New Mexico"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 69.87,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 87.98,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -18.11,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 157.85
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-mercer-at-new-mexico.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T20:00:00-06:00",
+      "tipoff_utc": "2026-12-16T02:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "milwaukee",
+        "name": "Milwaukee"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 1.62,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 154.64,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-milwaukee-at-little-rock",
+      "home_team": {
+        "id": "little-rock",
+        "name": "Little Rock"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 76.51,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 78.13,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -1.62,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 154.64
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-milwaukee-at-little-rock.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "mississippi-valley-state",
+        "name": "Mississippi Valley State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 22.0,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 143.64,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-mississippi-valley-state-at-mississippi-state",
+      "home_team": {
+        "id": "mississippi-state",
+        "name": "Mississippi State"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 60.82,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 82.82,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -22.0,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 143.64
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-mississippi-valley-state-at-mississippi-state.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:30:00-06:00",
+      "tipoff_utc": "2026-12-16T00:30:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "morgan-state",
+        "name": "Morgan State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 28.44,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 149.22,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-morgan-state-at-maryland",
+      "home_team": {
+        "id": "maryland",
+        "name": "Maryland"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 60.39,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 88.83,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -28.44,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 149.22
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-morgan-state-at-maryland.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "mount-st-mary-s",
+        "name": "Mount St. Mary's"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 37.18,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 146.94,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-mount-st-mary-s-at-creighton",
+      "home_team": {
+        "id": "creighton",
+        "name": "Creighton"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 54.88,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 92.06,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -37.18,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 146.94
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-mount-st-mary-s-at-creighton.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "nc-state",
+        "name": "NC State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": -2.83,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 150.91,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-nc-state-at-north-carolina",
+      "home_team": {
+        "id": "north-carolina",
+        "name": "North Carolina"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": true,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 76.87,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 74.04,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": 2.83,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 150.91
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-nc-state-at-north-carolina.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "north-alabama",
+        "name": "North Alabama"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 0.0,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 160.1,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-north-alabama-at-morehead-state",
+      "home_team": {
+        "id": "morehead-state",
+        "name": "Morehead State"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 80.05,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 80.05,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -0.0,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 160.1
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-north-alabama-at-morehead-state.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T16:00:00-06:00",
+      "tipoff_utc": "2026-12-15T22:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "north-carolina-central",
+        "name": "North Carolina Central"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 28.73,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 138.41,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-north-carolina-central-at-high-point",
+      "home_team": {
+        "id": "high-point",
+        "name": "High Point"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 54.84,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 83.57,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -28.73,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 138.41
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-north-carolina-central-at-high-point.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "northern-kentucky",
+        "name": "Northern Kentucky"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 8.31,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 140.09,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-northern-kentucky-at-east-tennessee-state",
+      "home_team": {
+        "id": "east-tennessee-state",
+        "name": "East Tennessee State"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 65.89,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 74.2,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -8.31,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 140.09
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-northern-kentucky-at-east-tennessee-state.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "pacific",
+        "name": "Pacific"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 6.89,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 135.59,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-pacific-at-new-mexico-state",
+      "home_team": {
+        "id": "new-mexico-state",
+        "name": "New Mexico State"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 64.35,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 71.24,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -6.89,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 135.59
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-pacific-at-new-mexico-state.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:30:00-06:00",
+      "tipoff_utc": "2026-12-16T01:30:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "sam-houston",
+        "name": "Sam Houston"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": -9.86,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 145.6,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-sam-houston-at-omaha",
+      "home_team": {
+        "id": "omaha",
+        "name": "Omaha"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 77.73,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 67.87,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": 9.86,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 145.6
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-sam-houston-at-omaha.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:45:00-06:00",
+      "tipoff_utc": "2026-12-16T01:45:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "siena",
+        "name": "Siena"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": -10.2,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 163.48,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-siena-at-monmouth",
+      "home_team": {
+        "id": "monmouth",
+        "name": "Monmouth"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 86.84,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 76.64,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": 10.2,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 163.48
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-siena-at-monmouth.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T16:00:00-06:00",
+      "tipoff_utc": "2026-12-15T22:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "stony-brook",
+        "name": "Stony Brook"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 14.83,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 141.65,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-stony-brook-at-ohio-state",
+      "home_team": {
+        "id": "ohio-state",
+        "name": "Ohio State"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 63.41,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 78.24,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -14.83,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 141.65
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-stony-brook-at-ohio-state.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T17:00:00-06:00",
+      "tipoff_utc": "2026-12-15T23:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "uc-san-diego",
+        "name": "UC San Diego"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 7.44,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 158.7,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-uc-san-diego-at-st-thomas-mn",
+      "home_team": {
+        "id": "st-thomas-mn",
+        "name": "St. Thomas (MN)"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 75.63,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 83.07,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -7.44,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 158.7
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-uc-san-diego-at-st-thomas-mn.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T19:00:00-06:00",
+      "tipoff_utc": "2026-12-16T01:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "unc-greensboro",
+        "name": "UNC Greensboro"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 20.69,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 133.89,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-unc-greensboro-at-seton-hall",
+      "home_team": {
+        "id": "seton-hall",
+        "name": "Seton Hall"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 56.6,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 77.29,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -20.69,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 133.89
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-unc-greensboro-at-seton-hall.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "utrgv",
+        "name": "UTRGV"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 11.58,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 141.2,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-utrgv-at-dayton",
+      "home_team": {
+        "id": "dayton",
+        "name": "Dayton"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 64.81,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 76.39,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -11.58,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 141.2
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-utrgv-at-dayton.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "weber-state",
+        "name": "Weber State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 31.2,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 170.54,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-weber-state-at-byu",
+      "home_team": {
+        "id": "byu",
+        "name": "BYU"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 69.67,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 100.87,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -31.2,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 170.54
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-weber-state-at-byu.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T20:00:00-06:00",
+      "tipoff_utc": "2026-12-16T02:00:00Z",
+      "venue": null
+    },
+    {
+      "away_team": {
+        "id": "youngstown-state",
+        "name": "Youngstown State"
+      },
+      "comparison": {
+        "spread": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 28.64,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        },
+        "total": {
+          "consensus_available": false,
+          "largest_deviation_sources": [],
+          "median": 140.76,
+          "origin": "system_calculation",
+          "range_points": 0.0,
+          "source_count": 1
+        }
+      },
+      "consensus_home_spread": null,
+      "consensus_total": null,
+      "data_issues": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "draftkings": null,
+      "game_id": "cbb-2027-2026-12-15-youngstown-state-at-ole-miss",
+      "home_team": {
+        "id": "ole-miss",
+        "name": "Ole Miss"
+      },
+      "market_available": false,
+      "missing_sources": [
+        "barttorvik",
+        "dratings"
+      ],
+      "neutral_site": false,
+      "pregame": true,
+      "projections": [
+        {
+          "away_score": 56.06,
+          "basis": "end_of_regulation",
+          "freshness": "fresh",
+          "home_score": 84.7,
+          "observed_at": "2026-12-15T12:33:27.124000Z",
+          "origin": "source_observation",
+          "projected_home_spread": -28.64,
+          "provider": "haslametrics",
+          "retrieved_at": "2026-12-15T12:33:27.124000Z",
+          "source_as_of_date": "2026-12-14",
+          "source_updated_at": null,
+          "source_url": "https://www.haslametrics.com/",
+          "total": 140.76
+        }
+      ],
+      "research": {
+        "spread": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        },
+        "total": {
+          "actionable": false,
+          "agreeing_source_count": 0,
+          "classification": "PROJECTION_ONLY",
+          "difference": null,
+          "market_freshness": {
+            "age_hours": null,
+            "reasons": [
+              "not_imported"
+            ],
+            "state": "missing"
+          },
+          "market_observed_at": null,
+          "preferred": null,
+          "source_count": 1,
+          "verified_market_observation": false
+        }
+      },
+      "resource": {
+        "path": "data/intelligence/games/cbb-2027-2026-12-15-youngstown-state-at-ole-miss.json"
+      },
+      "status": "scheduled",
+      "tipoff_central": "2026-12-15T18:00:00-06:00",
+      "tipoff_utc": "2026-12-16T00:00:00Z",
       "venue": null
     }
   ],
-  "generated_at": "2026-12-14T13:00:38.983706Z",
+  "generated_at": "2026-12-15T13:04:07.778913Z",
   "history": {
     "github_path": "docs/cbb/data/intelligence/history/index.json",
     "github_raw_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cbb/data/intelligence/history/index.json",
@@ -1209,12 +3681,12 @@
     "url": "https://jptx817.github.io/sports_fun_preview/cbb/data/intelligence/history/index.json"
   },
   "immutable_edition": {
-    "github_path": "docs/cbb/data/intelligence/history/editions/1d118ace0cc5d64c09a335e95bb7881cdf08106b422452c68492403b40ae68f7.json",
-    "github_raw_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cbb/data/intelligence/history/editions/1d118ace0cc5d64c09a335e95bb7881cdf08106b422452c68492403b40ae68f7.json",
+    "github_path": "docs/cbb/data/intelligence/history/editions/8fbbe2186a2bff62f0497428984ac86cda3f100668c6fa56115afb7f92e18e8d.json",
+    "github_raw_url": "https://raw.githubusercontent.com/jptx817/sports_fun_preview/main/docs/cbb/data/intelligence/history/editions/8fbbe2186a2bff62f0497428984ac86cda3f100668c6fa56115afb7f92e18e8d.json",
     "github_ref": "main",
     "github_repository": "jptx817/sports_fun_preview",
-    "path": "data/intelligence/history/editions/1d118ace0cc5d64c09a335e95bb7881cdf08106b422452c68492403b40ae68f7.json",
-    "url": "https://jptx817.github.io/sports_fun_preview/cbb/data/intelligence/history/editions/1d118ace0cc5d64c09a335e95bb7881cdf08106b422452c68492403b40ae68f7.json"
+    "path": "data/intelligence/history/editions/8fbbe2186a2bff62f0497428984ac86cda3f100668c6fa56115afb7f92e18e8d.json",
+    "url": "https://jptx817.github.io/sports_fun_preview/cbb/data/intelligence/history/editions/8fbbe2186a2bff62f0497428984ac86cda3f100668c6fa56115afb7f92e18e8d.json"
   },
   "interpretation_policy": "Source observations and system calculations are labeled separately. A discrepant forecast alone cannot explain why a source differs. Source-provided prose is unavailable unless linked; no invented commentary.",
   "kind": "board",
@@ -1222,18 +3694,18 @@
     "criteria": "Top five by fresh eligible source range or projected scoring level. Strong agreement: 3+ systems and both ranges <=2 points. Team rank gap >=25 places. Descriptive screens, not optimized thresholds or betting recommendations.",
     "groups": {
       "highest_projected_totals": [
-        "cbb-2027-2026-12-14-queens-at-sacred-heart",
-        "cbb-2027-2026-12-14-winthrop-at-wyoming",
-        "cbb-2027-2026-12-14-arizona-state-at-oregon-state",
-        "cbb-2027-2026-12-14-santa-clara-at-mcneese",
-        "cbb-2027-2026-12-14-stetson-at-cincinnati"
+        "cbb-2027-2026-12-15-weber-state-at-byu",
+        "cbb-2027-2026-12-15-siena-at-monmouth",
+        "cbb-2027-2026-12-15-north-alabama-at-morehead-state",
+        "cbb-2027-2026-12-15-uc-san-diego-at-st-thomas-mn",
+        "cbb-2027-2026-12-15-mercer-at-new-mexico"
       ],
       "lowest_projected_totals": [
-        "cbb-2027-2026-12-14-northwestern-state-at-ut-martin",
-        "cbb-2027-2026-12-14-towson-at-howard",
-        "cbb-2027-2026-12-14-northern-colorado-at-stanford",
-        "cbb-2027-2026-12-14-denver-at-utah-tech",
-        "cbb-2027-2026-12-14-california-baptist-at-uc-davis"
+        "cbb-2027-2026-12-15-incarnate-word-at-texas-tech",
+        "cbb-2027-2026-12-15-iona-at-charlotte",
+        "cbb-2027-2026-12-15-clemson-at-south-carolina",
+        "cbb-2027-2026-12-15-unc-greensboro-at-seton-hall",
+        "cbb-2027-2026-12-15-indiana-state-at-uic"
       ],
       "market_differences": [],
       "spread_disagreement": [],
@@ -1280,13 +3752,13 @@
       "state": "missing"
     },
     "haslametrics": {
-      "latest_retrieved_at": "2026-12-14T12:35:03.939000Z",
-      "newest_observed_at": "2026-12-14T12:35:03.939000Z",
-      "observations": 11,
-      "oldest_observed_at": "2026-12-14T12:35:03.939000Z",
+      "latest_retrieved_at": "2026-12-15T12:33:27.124000Z",
+      "newest_observed_at": "2026-12-15T12:33:27.124000Z",
+      "observations": 35,
+      "oldest_observed_at": "2026-12-15T12:33:27.124000Z",
       "provider_update_known": false,
       "source_as_of_dates": [
-        "2026-12-13"
+        "2026-12-14"
       ],
       "state": "fresh"
     }
