@@ -1,0 +1,354 @@
+{
+  "away_team": {
+    "id": "stony-brook",
+    "name": "Stony Brook",
+    "source_ids": {
+      "haslametrics": "5261"
+    }
+  },
+  "comparisons": {
+    "spread": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "available_source_count": 1,
+      "basis_note": "Provider score basis retained; DraftKings is full game including overtime.",
+      "classification": "INCOMPLETE_MARKET",
+      "difference": null,
+      "market_complete": false,
+      "median": -2.63,
+      "missing_providers": [
+        "barttorvik",
+        "dratings"
+      ],
+      "preferred": null,
+      "providers": [
+        "haslametrics"
+      ],
+      "range": [
+        -2.63,
+        -2.63
+      ],
+      "range_points": 0.0,
+      "source_count": 1,
+      "threshold_met": false
+    },
+    "total": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "available_source_count": 1,
+      "basis_note": "Provider score basis retained; DraftKings is full game including overtime.",
+      "classification": "INCOMPLETE_MARKET",
+      "difference": null,
+      "market_complete": false,
+      "median": 126.85,
+      "missing_providers": [
+        "barttorvik",
+        "dratings"
+      ],
+      "preferred": null,
+      "providers": [
+        "haslametrics"
+      ],
+      "range": [
+        126.85,
+        126.85
+      ],
+      "range_points": 0.0,
+      "source_count": 1,
+      "threshold_met": false
+    }
+  },
+  "data_issues": [
+    "draftkings_line_missing",
+    "draftkings_market_missing"
+  ],
+  "decision": "REVIEW_ONLY",
+  "detail_url": "https://jptx817.github.io/sports_fun_preview/cbb/data/games/cbb-2027-2027-01-02-stony-brook-at-hofstra.json",
+  "draftkings": null,
+  "final": null,
+  "game_date": "2027-01-02",
+  "game_id": "cbb-2027-2027-01-02-stony-brook-at-hofstra",
+  "generated_at": "2027-01-02T13:02:08.683507Z",
+  "home_designation_basis": "provider_designated_home",
+  "home_team": {
+    "id": "hofstra",
+    "name": "Hofstra",
+    "source_ids": {
+      "haslametrics": "4573"
+    }
+  },
+  "imported_at": "2027-01-02T12:46:17.724701Z",
+  "last_verified_refresh": {
+    "comparison": null,
+    "draftkings": null,
+    "haslametrics": "2027-01-02T12:31:13.272000Z",
+    "schedule": "2027-01-02T12:31:13.272000Z"
+  },
+  "market_timeline": {
+    "observations": 0,
+    "verified_closing": null,
+    "verified_opening": null
+  },
+  "neutral_site": false,
+  "observed_at": "2027-01-02T12:31:13.272000Z",
+  "pregame": true,
+  "pregame_snapshot_id": null,
+  "projections": [
+    {
+      "away_score": 64.74,
+      "away_source_id": "5261",
+      "basis": "end_of_regulation",
+      "comparisons": {
+        "spread": {
+          "difference": null,
+          "preferred": null,
+          "threshold_met": false
+        },
+        "total": {
+          "difference": null,
+          "preferred": null,
+          "threshold_met": false
+        }
+      },
+      "freshness": {
+        "age_hours": 0.515,
+        "provider_update_known": false,
+        "reasons": [],
+        "state": "fresh"
+      },
+      "game_id": "cbb-2027-2027-01-02-stony-brook-at-hofstra",
+      "haslametrics_signals": {
+        "spread": false,
+        "total": false
+      },
+      "home_margin": -2.63,
+      "home_score": 62.11,
+      "home_source_id": "4573",
+      "imported_at": "2027-01-02T13:01:19.843948Z",
+      "observation_id": "792935b3b24e579c84ab0803917b3f5b47abec8f057554c8cdba556981adfe9d",
+      "observed_at": "2027-01-02T12:31:13.272000Z",
+      "projected_home_spread": 2.63,
+      "provider": "haslametrics",
+      "retrieved_at": "2027-01-02T12:31:13.272000Z",
+      "source_as_of_date": "2027-01-01",
+      "source_updated_at": null,
+      "source_url": "https://www.haslametrics.com/",
+      "spread_eligible": true,
+      "total": 126.85,
+      "total_eligible": true,
+      "transport": "manual_csv"
+    }
+  ],
+  "retrieved_at": "2027-01-02T12:31:13.272000Z",
+  "schema_version": "0.4.0",
+  "screening": {
+    "spread": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "associated_price": null,
+      "basis": "median_per_independent_system_vs_draftkings",
+      "classification": "PROJECTION_ONLY",
+      "consensus": {
+        "agreeing_source_count": 0,
+        "basis": "median_per_independent_system_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "majority_agreement": false,
+        "median": -2.63,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing",
+          "fewer_than_three_independent_sources"
+        ],
+        "threshold_met": false,
+        "unanimous": false
+      },
+      "difference": null,
+      "individual_projections": [
+        {
+          "difference": null,
+          "imported_at": "2027-01-02T13:01:19.843948Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2027-01-02T12:31:13.272000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2027-01-02T12:31:13.272000Z",
+          "source_as_of_date": "2027-01-01",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": -2.63
+        }
+      ],
+      "majority_agreement": false,
+      "market_freshness": {
+        "age_hours": null,
+        "reasons": [
+          "not_imported"
+        ],
+        "state": "missing"
+      },
+      "market_line": null,
+      "market_observed_at": null,
+      "market_side": null,
+      "median": -2.63,
+      "preferred": null,
+      "preliminary": {
+        "classification": "PROJECTION_ONLY",
+        "difference": null,
+        "preferred": null,
+        "threshold_met": false
+      },
+      "projected_side": "AWAY",
+      "qualifying_source_count": 0,
+      "range": [
+        -2.63,
+        -2.63
+      ],
+      "range_points": 0.0,
+      "reasons": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "research_only": true,
+      "single_source": {
+        "basis": "haslametrics_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing"
+        ],
+        "threshold_met": false
+      },
+      "source_count": 1,
+      "source_observations": [
+        {
+          "difference": null,
+          "imported_at": "2027-01-02T13:01:19.843948Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2027-01-02T12:31:13.272000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2027-01-02T12:31:13.272000Z",
+          "source_as_of_date": "2027-01-01",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": -2.63
+        }
+      ],
+      "threshold_met": false,
+      "verified_market_observation": false
+    },
+    "total": {
+      "actionable": false,
+      "agreeing_source_count": 0,
+      "associated_price": null,
+      "basis": "median_per_independent_system_vs_draftkings",
+      "classification": "PROJECTION_ONLY",
+      "consensus": {
+        "agreeing_source_count": 0,
+        "basis": "median_per_independent_system_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "majority_agreement": false,
+        "median": 126.85,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing",
+          "fewer_than_three_independent_sources"
+        ],
+        "threshold_met": false,
+        "unanimous": false
+      },
+      "difference": null,
+      "individual_projections": [
+        {
+          "difference": null,
+          "imported_at": "2027-01-02T13:01:19.843948Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2027-01-02T12:31:13.272000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2027-01-02T12:31:13.272000Z",
+          "source_as_of_date": "2027-01-01",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": 126.85
+        }
+      ],
+      "majority_agreement": false,
+      "market_freshness": {
+        "age_hours": null,
+        "reasons": [
+          "not_imported"
+        ],
+        "state": "missing"
+      },
+      "market_line": null,
+      "market_observed_at": null,
+      "market_side": null,
+      "median": 126.85,
+      "preferred": null,
+      "preliminary": {
+        "classification": "PROJECTION_ONLY",
+        "difference": null,
+        "preferred": null,
+        "threshold_met": false
+      },
+      "projected_side": null,
+      "qualifying_source_count": 0,
+      "range": [
+        126.85,
+        126.85
+      ],
+      "range_points": 0.0,
+      "reasons": [
+        "draftkings_line_missing",
+        "draftkings_market_missing"
+      ],
+      "research_only": true,
+      "single_source": {
+        "basis": "haslametrics_vs_draftkings",
+        "classification": "INSUFFICIENT_DATA",
+        "difference": null,
+        "preferred": null,
+        "reasons": [
+          "draftkings_line_missing",
+          "draftkings_market_missing"
+        ],
+        "threshold_met": false
+      },
+      "source_count": 1,
+      "source_observations": [
+        {
+          "difference": null,
+          "imported_at": "2027-01-02T13:01:19.843948Z",
+          "independent_system": "haslametrics",
+          "observed_at": "2027-01-02T12:31:13.272000Z",
+          "preferred": null,
+          "provider": "haslametrics",
+          "retrieved_at": "2027-01-02T12:31:13.272000Z",
+          "source_as_of_date": "2027-01-01",
+          "source_updated_at": null,
+          "threshold_met": false,
+          "value": 126.85
+        }
+      ],
+      "threshold_met": false,
+      "verified_market_observation": false
+    }
+  },
+  "season": "2026-27",
+  "source_as_of_date": null,
+  "source_game_ids": {
+    "haslametrics": "haslametrics-5261-4573"
+  },
+  "source_updated_at": null,
+  "source_url": "https://www.haslametrics.com/",
+  "status": "scheduled",
+  "tipoff_central": "2027-01-02T13:00:00-06:00",
+  "tipoff_utc": "2027-01-02T19:00:00Z"
+}
